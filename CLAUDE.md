@@ -15,12 +15,20 @@ Read `DESIGN.md` first and follow it: tokens, components, motion, accessibility 
 - `js/site.js`: renders the nav, footer, project cards, case-study sidebar and "More projects" carousel, and runs the animations.
 - New case study: copy `project-template.html` (steps in `README.md`).
 - `_redirects`: redirect rules for old Framer URLs. The Pages workflow turns each rule into a redirect page, and skips a rule that names a real page. It has no rules now: `/onsite`, `/aside` and `/spotlight` are pages again.
-- Other Projects (the UX case studies On Site, Aside, Spotlight) are the entries with `group: "other"` in `js/projects.js`. They get smaller cards at the bottom of Selected Works only. Their pages match the owner's original Framer pages (https://flowing-square-886337.framer.app/onsite, /aside, /spotlight): keep their text and layout, built with the blocks in `DESIGN.md` §4.14.
+- Other Projects (the UX case studies On Site, Aside, Spotlight) are the entries with `group: "other"` in `js/projects.js`. They get smaller cards at the bottom of Selected Works only. Their pages follow the owner's original Framer pages (https://flowing-square-886337.framer.app/onsite, /aside, /spotlight): keep their text and layout, built with the blocks in `DESIGN.md` §4.14, but with headings in sentence case like the rest of the site.
 - `.github/workflows/pages.yml`: publishes the site to GitHub Pages on every push to `main`.
+
+## Fonts
+
+Inter is hosted with the site (`assets/fonts/inter-latin.woff2`), never loaded from Google Fonts, so no visitor data goes to Google and the Imprint's fonts section stays true. To change the typeface, add its file under `assets/fonts/`, update the `@font-face` rule and `--font` in `css/style.css` and the preload link on every page.
+
+## Analytics
+
+GoatCounter (https://ivan-alfonsoburgos.goatcounter.com) counts visits. Its script sits before `</body>` on every page, including `project-template.html` and `projects/solarimo/`. A new page needs it too. The Imprint's "Webanalyse mit GoatCounter" section describes what it collects; update it if the setup changes.
 
 ## Cache busting
 
-GitHub Pages lets browsers cache files for 10 minutes, so an edited file can look unchanged. Every page links the stylesheet and scripts with a version tag (`css/style.css?v=20261109`). When `css/style.css`, `js/site.js` or `js/projects.js` changes, set the tag to the current date on every page. When an image's content changes, give it a new filename rather than overwriting it.
+GitHub Pages lets browsers cache files for 10 minutes, so an edited file can look unchanged. Every page links the stylesheet and scripts with a version tag (`css/style.css?v=20261126f`). When `css/style.css`, `js/site.js` or `js/projects.js` changes, set the tag to the current date on every page. When an image's content changes, give it a new filename rather than overwriting it.
 
 ## Checking changes
 

@@ -11,10 +11,8 @@
   <link rel="icon" href="assets/img/favicon-light.png" media="(prefers-color-scheme: light)">
   <link rel="icon" href="assets/img/favicon-dark.png" media="(prefers-color-scheme: dark)">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="css/style.css?v=20261118c">
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css?v=20261126f">
   <script>document.documentElement.classList.add("js")</script>
 </head>
 <body data-page="project" data-project="affordable-for-whom">
@@ -29,10 +27,10 @@
       </div>
 
       <dl class="facts">
-        <div><dt>Type</dt><dd>Student Project</dd></div>
-        <div><dt>Category</dt><dd>Urban Data</dd></div>
+        <div><dt>Type</dt><dd>Student project</dd></div>
+        <div><dt>Category</dt><dd>Urban data</dd></div>
         <div><dt>Timeframe</dt><dd>1 month</dd></div>
-        <div><dt>Tools</dt><dd>Figma, Photoshop</dd></div>
+        <div><dt>Tools</dt><dd>Python, Plotly, Streamlit</dd></div>
       </dl>
 
       <!-- Intro -->
@@ -45,7 +43,7 @@
       </section>
 
       <!-- Key questions -->
-      <section class="cols-3 cols-3--stack-narrow cols--equal cs-section" id="questions" data-toc="Key Questions" style="display:grid">
+      <section class="cols-3 cols-3--stack-narrow cols--equal cs-section" id="questions" data-toc="Key questions" style="display:grid">
         <div class="tile">
           <span class="badge badge--lg">1</span>
           <h3 class="tile__q">Who is actually being priced out?</h3>
@@ -64,9 +62,9 @@
       </section>
 
       <!-- Concepts -->
-      <section class="concepts cs-section" id="concepts" data-toc="Key Concepts">
+      <section class="concepts cs-section" id="concepts" data-toc="Key concepts">
         <div class="concept">
-          <header class="cs-head"><h2>What is Housing Affordability?</h2></header>
+          <header class="cs-head"><h2>What is housing affordability?</h2></header>
           <div class="concept__row concept__row--center">
             <div class="prose"><p>Housing is considered <strong>affordable</strong> if a household spends no more than <strong>30% of its net income</strong> on rent.<br>Rent burden above this threshold is considered financially straining, especially for low-income households.</p></div>
             <img class="concept__img" src="assets/img/afw-affordability.png" alt="Diagram: rent should take at most 30% of net income" width="1156" height="320" loading="lazy">
@@ -90,7 +88,7 @@
         </div>
 
         <div class="concept">
-          <header class="cs-head"><h2>What kind of Rent is analyzed?</h2></header>
+          <header class="cs-head"><h2>What kind of rent is analyzed?</h2></header>
           <div class="concept__row concept__row--center" style="gap:20px">
             <div class="prose"><p>This project uses <strong>cold rent (Kaltmiete)</strong> from <strong>new listings</strong>, reflecting market entry prices between 2013 and 2023.<br>These prices are not the same as the <strong>Mietspiegel</strong>, which represents average rents across existing contracts.<br>Warm rent (<em>Warmmiete</em>), which includes heating and service charges, is not analyzed here.</p></div>
             <div class="prose">
@@ -106,7 +104,7 @@
         </div>
 
         <div class="concept">
-          <header class="cs-head"><h2>What is Subsidized Housing?</h2></header>
+          <header class="cs-head"><h2>What is subsidized housing?</h2></header>
           <div class="concept__row" style="gap:20px">
             <div class="prose"><p>Subsidized housing includes units with <strong>rent or access restrictions</strong>, often tied to public funding.<br>Tenants typically need a <strong>WBS certificate</strong> <em>(Wohnungsberechtigungsschein)</em> to qualify.<br>These units can be owned by either <strong>public</strong> or <strong>private</strong> landlords.</p></div>
             <img class="concept__img" style="max-height:250px; object-position:50% 50%" src="assets/img/afw-subsidies.png" alt="Public and private subsidized housing" width="500" height="500" loading="lazy">
@@ -114,7 +112,7 @@
         </div>
 
         <div class="concept">
-          <header class="cs-head"><h2>What Income is used?</h2></header>
+          <header class="cs-head"><h2>What income is used?</h2></header>
           <div class="concept__row" style="gap:20px">
             <div class="prose"><p>This project uses <strong>monthly net income per inhabitant</strong> <em>(Verfügbares Einkommen der privaten Haushalte je Einwohner)</em></p></div>
             <div class="prose">
@@ -130,7 +128,7 @@
       </section>
 
       <!-- Outro: the whole video links to the live app -->
-      <section class="cs-section" id="app" data-toc="The App">
+      <section class="cs-section" id="app" data-toc="The app">
         <a class="cs-media cs-media--link" href="https://ivan13f.github.io/affordable-for-whom/" target="_blank" rel="noopener" aria-label="Open the live Affordable for Whom? app">
           <video src="assets/video/afw-outro-app.mp4" poster="assets/img/afw-outro-app-poster.jpg" muted loop playsinline preload="metadata" data-autoplay></video>
         </a>
@@ -141,7 +139,9 @@
   <section data-more-projects></section>
   <div data-footer></div>
 
-  <script src="js/projects.js?v=20261118c"></script>
-  <script src="js/site.js?v=20261118c"></script>
+  <script src="js/projects.js?v=20261126f"></script>
+  <script src="js/site.js?v=20261126f"></script>
+  <script data-goatcounter="https://ivan-alfonsoburgos.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

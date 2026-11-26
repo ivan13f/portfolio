@@ -11,10 +11,8 @@
   <link rel="icon" href="assets/img/favicon-light.png" media="(prefers-color-scheme: light)">
   <link rel="icon" href="assets/img/favicon-dark.png" media="(prefers-color-scheme: dark)">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="css/style.css?v=20261118c">
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css?v=20261126f">
   <script>document.documentElement.classList.add("js")</script>
 </head>
 <body data-page="project" data-project="uneven-ground">
@@ -29,17 +27,17 @@
       </div>
 
       <dl class="facts">
-        <div><dt>Type</dt><dd>Personal Project</dd></div>
-        <div><dt>Category</dt><dd>Data Story</dd></div>
-        <div><dt>Timeframe</dt><dd>2026</dd></div>
+        <div><dt>Type</dt><dd>Personal project</dd></div>
+        <div><dt>Category</dt><dd>Data story</dd></div>
+        <div><dt>Timeframe</dt><dd>10 weeks</dd></div>
         <div><dt>Tools</dt><dd>Python, Observable Framework, D3.js</dd></div>
       </dl>
 
       <div class="cs-sections">
 
-        <section class="cs-section" id="dataset" data-toc="The Dataset">
+        <section class="cs-section" id="dataset" data-toc="The dataset">
           <div class="stack">
-            <header class="cs-head"><p class="eyebrow">The Dataset</p><h2>13 indicators in 173 countries from 2000 to 2021</h2></header>
+            <header class="cs-head"><p class="eyebrow">The dataset</p><h2>13 indicators in 173 countries from 2000 to 2021</h2></header>
             <div class="prose">
               <p><strong>Uneven Ground</strong> is an article about what the world’s laws say about trans people. It is built on the <a href="https://www.myleswilliamson.net/trip-data" target="_blank" rel="noopener">Trans Rights Indicator Project ↗︎</a> (TRIP), which political scientist Myles Williamson created for his doctoral research at the University of Alabama and published in <em>Perspectives on Politics</em> in 2024.</p>
               <p>Williamson coded the laws of 173 countries by hand, for every year from 2000 to 2021, using 13 yes-or-no indicators in three groups. A country’s score is the number of those 13 it meets.</p>
@@ -81,9 +79,9 @@
           </p>
         </section>
 
-        <section class="cs-section" id="story" data-toc="Finding the Story">
+        <section class="cs-section" id="story" data-toc="Finding the story">
           <div class="stack">
-            <header class="cs-head"><p class="eyebrow">Finding the Story</p><h2>Beyond the average</h2></header>
+            <header class="cs-head"><p class="eyebrow">Finding the story</p><h2>Beyond the average</h2></header>
             <div class="prose">
               <p>When I first explored the data in Python, the headline seemed like a classic piece of good news: the average global score more than doubled, jumping from 10.9% in 2000 to 23.5% in 2021.</p>
               <p>It’s easy to stop there and build a cheerful trend line. But when I plotted the median and percentiles right alongside that average, the picture completely fell apart.</p>
@@ -93,9 +91,9 @@
           </div>
         </section>
 
-        <section class="cs-section cs-section--mid" id="design" data-toc="Design Process &amp; Decisions">
+        <section class="cs-section cs-section--mid" id="design" data-toc="Design process &amp; decisions">
           <div class="stack">
-            <header class="cs-head"><p class="eyebrow">Design Process &amp; Decisions</p><h2>From a dashboard to one story</h2></header>
+            <header class="cs-head"><p class="eyebrow">Design process &amp; decisions</p><h2>From a dashboard to one story</h2></header>
             <div class="prose">
               <p>The project didn’t start as an article. My first version was a dark, multi-page explorer with global, regional and country views, and a chart for each: trend lines, a map, a beeswarm, country comparisons. This played too much in the ranking system and was not telling a specific story. I fell into the trap of “dashboarding” without a clear storyline.</p>
               <p>Once the finding was clear, I cut it down to a single page driven by four central questions, anchored by one primary chart each.</p>
@@ -113,35 +111,27 @@
             <div class="prose"><p>Here is how those four core questions shaped the final piece:</p></div>
           </div>
 
-          <div class="concept__row concept__row--thumb">
-            <div class="stack">
-              <h4 class="tile__title">1. What the average hides</h4>
-              <div class="prose"><p>Instead of relying on a single, misleading average line, the chart opens with the average and then layers on the median, the middle half, the top 10% threshold, and the bottom quarter, step-by-step as you scroll. By the end, you see the top threshold climbing past 60% while the bottom quarter sits flat.</p></div>
-            </div>
+          <div class="stack">
+            <h4 class="tile__title num-title"><span class="ring">1</span>What the average hides</h4>
+            <div class="prose"><p>Instead of relying on a single, misleading average line, the chart opens with the average and then layers on the median, the middle half, the top 10% threshold, and the bottom quarter, step-by-step as you scroll. By the end, you see the top threshold climbing past 60% while the bottom quarter sits flat.</p></div>
             <div class="cs-media cs-media--pad" style="--media-bg:#F7F5F0"><img src="assets/img/uneven-ground-fig1.png" alt="Fig. 1: the distribution of TRIP scores from 2000 to 2021, with the top 10% threshold climbing to 61.5% while the bottom quarter stays at 7.7%" width="1440" height="1198" loading="lazy" decoding="async" data-zoom></div>
           </div>
 
-          <div class="concept__row concept__row--thumb">
-            <div class="stack">
-              <h4 class="tile__title">2. A map of exceptions</h4>
-              <div class="prose"><p>A global map keeps geography grounded. Instead of forcing users to pan and zoom, the page flies from region to region on scroll, highlighting regional patterns and calling out exceptions directly on the canvas. I also changed the continuous color scale used at the beginning; since 78% of countries score 0, 1, or 2, a gradient turned most of the world into a blur. Six fixed classes make the differences clearer.</p></div>
-            </div>
+          <div class="stack">
+            <h4 class="tile__title num-title"><span class="ring">2</span>A map of exceptions</h4>
+            <div class="prose"><p>A global map keeps geography grounded. Instead of forcing users to pan and zoom, the page flies from region to region on scroll, highlighting regional patterns and calling out exceptions directly on the canvas. I also changed the continuous color scale used at the beginning; since 78% of countries score 0, 1, or 2, a gradient turned most of the world into a blur. Six fixed classes make the differences clearer.</p></div>
             <div class="cs-media cs-media--pad" style="--media-bg:#F7F5F0"><img src="assets/img/uneven-ground-map.png" alt="Fig. 2: the world map zoomed into South Asia, with Pakistan at 11 of 13 and India at 8 labelled directly on the map" width="1838" height="1482" loading="lazy" decoding="async" data-zoom></div>
           </div>
 
-          <div class="concept__row concept__row--thumb">
-            <div class="stack">
-              <h4 class="tile__title">3. Recognition before protection</h4>
-              <div class="prose"><p>Plotting the 13 indicators over time revealed a clear sequencing: legal gender marker changes climbed first, while broader anti-discrimination protections largely accelerated after 2010. A clean dumbbell plot comparing 2000 to 2021 made all 13 rows instantly readable at a glance.</p></div>
-            </div>
+          <div class="stack">
+            <h4 class="tile__title num-title"><span class="ring">3</span>Recognition before protection</h4>
+            <div class="prose"><p>Plotting the 13 indicators over time revealed a clear sequencing: legal gender marker changes climbed first, while broader anti-discrimination protections largely accelerated after 2010. A clean dumbbell plot comparing 2000 to 2021 made all 13 rows instantly readable at a glance.</p></div>
             <div class="cs-media cs-media--pad" style="--media-bg:#F7F5F0"><img src="assets/img/uneven-ground-fig3.png" alt="Fig. 3: a dumbbell plot of the share of countries with each of the 13 rights in 2000 and 2021, grouped into criminalization, recognition and protection" width="1838" height="2020" loading="lazy" decoding="async" data-zoom></div>
           </div>
 
-          <div class="concept__row concept__row--thumb">
-            <div class="stack">
-              <h4 class="tile__title">4. Every country, every year</h4>
-              <div class="prose"><p>The flagship chart at the end packs every country and every year into a single heatmap sorted by 2021 scores. The finding turns into a specific visual shape: a dark, dense corner at the top right, and a bottom half that barely flickers over two decades. A search box lets you find any country.</p></div>
-            </div>
+          <div class="stack">
+            <h4 class="tile__title num-title"><span class="ring">4</span>Every country, every year</h4>
+            <div class="prose"><p>The flagship chart at the end packs every country and every year into a single heatmap sorted by 2021 scores. The finding turns into a specific visual shape: a dark, dense corner at the top right, and a bottom half that barely flickers over two decades. A search box lets you find any country.</p></div>
             <div class="cs-media cs-media--pad" style="--media-bg:#F7F5F0"><img src="assets/img/uneven-ground-fig4.png" alt="Fig. 4: the full heatmap of 173 countries by 22 years, sorted by 2021 score, with a dark corner at the top right and a bottom half whose colours barely change from 2000 to 2021" width="1400" height="2168" loading="lazy" decoding="async" data-zoom></div>
           </div>
         </section>
@@ -163,7 +153,9 @@
   <section data-more-projects></section>
   <div data-footer></div>
 
-  <script src="js/projects.js?v=20261118c"></script>
-  <script src="js/site.js?v=20261118c"></script>
+  <script src="js/projects.js?v=20261126f"></script>
+  <script src="js/site.js?v=20261126f"></script>
+  <script data-goatcounter="https://ivan-alfonsoburgos.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

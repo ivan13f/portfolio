@@ -10,10 +10,8 @@
   <link rel="icon" href="assets/img/favicon-light.png" media="(prefers-color-scheme: light)">
   <link rel="icon" href="assets/img/favicon-dark.png" media="(prefers-color-scheme: dark)">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="css/style.css?v=20261118c">
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css?v=20261126f">
   <script>document.documentElement.classList.add("js")</script>
 </head>
 <body data-page="project" data-project="onsite">
@@ -28,16 +26,16 @@
       </div>
 
       <dl class="facts">
-        <div><dt>Type</dt><dd>Concept Project</dd></div>
-        <div><dt>Category</dt><dd>History Learning App</dd></div>
-        <div><dt>Timeframe</dt><dd>2 Months</dd></div>
+        <div><dt>Type</dt><dd>Concept project</dd></div>
+        <div><dt>Category</dt><dd>History learning app</dd></div>
+        <div><dt>Timeframe</dt><dd>2 months</dd></div>
         <div><dt>Tools</dt><dd>Figma, Photoshop, Illustrator</dd></div>
       </dl>
 
       <div class="cs-sections">
 
         <section class="cs-section" id="overview" data-toc="Overview">
-          <header class="cs-head"><p class="eyebrow">Overview</p><h2>The Brief and Idea</h2></header>
+          <header class="cs-head"><p class="eyebrow">Overview</p><h2>The brief and idea</h2></header>
           <div class="concept__row concept__row--thumb">
             <div class="prose">
               <p>The brief for this project was about working in an app with <strong>geo-located content.</strong></p>
@@ -58,15 +56,15 @@
         <section class="cs-section" id="problem" data-toc="Problem">
           <header class="cs-head"><p class="eyebrow">Problem</p><h2>What are the challenges in accessing historical information?</h2></header>
           <div class="cols-2 cols--equal cs-narrow">
-            <div class="tile tile--drs"><p class="tile__big">1</p><p>Online information is often <strong>overwhelming</strong> or too <strong>vague</strong>.</p></div>
-            <div class="tile tile--drs"><p class="tile__big">2</p><p>It's hard to know <strong>where to start</strong> when researching unfamiliar sites.</p></div>
-            <div class="tile tile--drs"><p class="tile__big">3</p><p>Museums and archives can be <strong>intimidating</strong>, and many people aren’t aware of their resources.</p></div>
-            <div class="tile tile--drs"><p class="tile__big">4</p><p><strong>Tourist guides</strong> are plentiful but lack accessible, detailed historical content.</p></div>
+            <div class="tile tile--drs"><span class="ring">1</span><p>Online information is often <strong>overwhelming</strong> or too <strong>vague</strong>.</p></div>
+            <div class="tile tile--drs"><span class="ring">2</span><p>It's hard to know <strong>where to start</strong> when researching unfamiliar sites.</p></div>
+            <div class="tile tile--drs"><span class="ring">3</span><p>Museums and archives can be <strong>intimidating</strong>, and many people aren’t aware of their resources.</p></div>
+            <div class="tile tile--drs"><span class="ring">4</span><p><strong>Tourist guides</strong> are plentiful but lack accessible, detailed historical content.</p></div>
           </div>
         </section>
 
         <section class="cs-section" id="objectives" data-toc="Objectives">
-          <header class="cs-head"><p class="eyebrow">Objectives</p><h2>Connecting User Learning Needs with Cultural Institutions' Educational Goals</h2></header>
+          <header class="cs-head"><p class="eyebrow">Objectives</p><h2>Connecting user learning needs with cultural institutions' educational goals</h2></header>
           <ol class="arc">
             <li class="arc__row"><span class="arc__num">1</span><p>Use geolocation to make Berlin's historical imagery easily accessible.</p></li>
             <li class="arc__row"><span class="arc__num">2</span><p>Curate and present archival material in a user-friendly format.</p></li>
@@ -77,20 +75,20 @@
           <img src="assets/img/onsite-explore.jpg" alt="A hand holds a phone showing On Site's Explore screen in front of the Oberbaumbrücke" width="940" height="860" loading="lazy" style="width:min(470px, 100%)">
         </section>
 
-        <section class="cs-section" id="research" data-toc="Research &amp; Insights">
-          <header class="cs-head"><p class="eyebrow">Research &amp; Insights</p><h2>An approach with 3 main discovery pillars</h2></header>
+        <section class="cs-section" id="research" data-toc="Research &amp; insights">
+          <header class="cs-head"><p class="eyebrow">Research &amp; insights</p><h2>An approach with 3 main discovery pillars</h2></header>
           <div class="cols-3 cols--equal cols-3--stack-narrow">
             <div class="tile tile--surface"><img class="tile__icon" src="assets/img/ux-icon-curiosity.png" alt="" width="80" height="80" loading="lazy"><h3 class="tile__title">Curiosity</h3><p>What sparks and satiates the curiosity around urban history?</p></div>
             <div class="tile tile--surface"><img class="tile__icon" src="assets/img/ux-icon-frustration.png" alt="" width="80" height="80" loading="lazy"><h3 class="tile__title">Frustrations</h3><p>At which point does frustration surpasses the curiosity?</p></div>
             <div class="tile tile--surface"><img class="tile__icon" src="assets/img/ux-icon-resources.png" alt="" width="80" height="80" loading="lazy"><h3 class="tile__title">Resources</h3><p>What are the go to tools for learning and what is missing?</p></div>
           </div>
 
-          <h3 class="cs-subhead">Direct Interviews</h3>
+          <h3 class="cs-subhead">Direct interviews</h3>
           <div class="tile">
             <div class="prose">
               <p><strong>What?</strong> Ways of learning about the history of a place</p>
-              <p><strong>Who?</strong> 10 Curious Berliners and Researchers/Students</p>
-              <p><strong>How to reach them?</strong> Social Media, University Ad</p>
+              <p><strong>Who?</strong> 10 curious Berliners and researchers/students</p>
+              <p><strong>How to reach them?</strong> Social media, university ad</p>
             </div>
             <aside class="callout callout--surface">
               <img src="assets/img/ux-icon-question.png" alt="" width="60" height="60" loading="lazy">
@@ -103,7 +101,7 @@
             <blockquote class="quote">“I appreciate when long texts are avoided or there is an audio option.”</blockquote>
           </div>
 
-          <h3 class="cs-subhead">Research Results</h3>
+          <h3 class="cs-subhead">Research results</h3>
           <div class="cols-2 cols--equal">
             <div class="tile tile--surface">
               <img class="tile__icon tile__icon--sm" src="assets/img/ux-icon-patterns.png" alt="" width="60" height="60" loading="lazy">
@@ -118,7 +116,7 @@
             </div>
             <div class="tile tile--surface">
               <img class="tile__icon tile__icon--sm" src="assets/img/ux-icon-pain.png" alt="" width="60" height="60" loading="lazy">
-              <h4 class="tile__lead">Pain Points</h4>
+              <h4 class="tile__lead">Pain points</h4>
               <div class="prose">
                 <p>Online information is either <strong>too much or too little</strong>.</p>
                 <p>Users struggle with <strong>where to start</strong> their research.</p>
@@ -127,7 +125,7 @@
             </div>
             <div class="tile tile--surface">
               <img class="tile__icon tile__icon--sm" src="assets/img/ux-icon-findings.png" alt="" width="60" height="60" loading="lazy">
-              <h4 class="tile__lead">Surprising Findings</h4>
+              <h4 class="tile__lead">Surprising findings</h4>
               <div class="prose">
                 <p><strong>Trustworthy sources</strong> are valued; tourist guides are avoided.</p>
                 <p>Users want a <strong>single reference point</strong> for curiosities.</p>
@@ -137,7 +135,7 @@
             </div>
             <div class="tile tile--surface">
               <img class="tile__icon tile__icon--sm" src="assets/img/ux-icon-goals.png" alt="" width="60" height="60" loading="lazy">
-              <h4 class="tile__lead">Goals Mentioned</h4>
+              <h4 class="tile__lead">Goals mentioned</h4>
               <div class="prose">
                 <p>Connect hard facts with <strong>narratives</strong> or specific <strong>themes</strong>.</p>
                 <p>Use <strong>audio</strong> for those who struggle with small screens.</p>
@@ -147,7 +145,7 @@
             </div>
           </div>
 
-          <h3 class="cs-subhead">Defining Requirements</h3>
+          <h3 class="cs-subhead">Defining requirements</h3>
           <article class="profile">
             <img src="assets/img/onsite-persona-david.jpg" alt="Black-and-white portrait of David, the first persona" width="530" height="486" loading="lazy">
             <div class="profile__body">
@@ -168,67 +166,67 @@
           </article>
 
           <div class="grid-table" style="--cols:3">
-            <p class="grid-table__head">User Stories</p>
-            <p class="grid-table__head">Requirements NEED</p>
-            <p class="grid-table__head">Requirements WANT</p>
+            <p class="grid-table__head">User stories</p>
+            <p class="grid-table__head">Requirements (need)</p>
+            <p class="grid-table__head">Requirements (want)</p>
 
             <div class="tile tile--surface tile--sm grid-table__row-start"><p>As a <strong>local Berliner</strong>, I want to know what specific sites in my surroundings are.</p></div>
-            <div class="tile tile--outline tile--sm" data-label="Requirements NEED"><div class="prose"><p>Create <strong>map</strong> with geolocations to be able to explore</p><p>Include <strong>GPS location</strong> to personalise view</p></div></div>
+            <div class="tile tile--outline tile--sm" data-label="Requirements (need)"><div class="prose"><p>Create <strong>map</strong> with geolocations to be able to explore</p><p>Include <strong>GPS location</strong> to personalise view</p></div></div>
             <div class="grid-table__gap" aria-hidden="true"></div>
 
             <div class="tile tile--surface tile--sm grid-table__row-start"><p>As a <strong>local Berliner</strong>, I want to learn more about specific <strong>topics</strong> that interest me.</p></div>
-            <div class="tile tile--outline tile--sm" data-label="Requirements NEED"><div class="prose"><p>Associate <strong>stories</strong> with specific sites.</p><p>Create a <strong>list of the stories</strong> available.</p></div></div>
+            <div class="tile tile--outline tile--sm" data-label="Requirements (need)"><div class="prose"><p>Associate <strong>stories</strong> with specific sites.</p><p>Create a <strong>list of the stories</strong> available.</p></div></div>
             <div class="grid-table__gap" aria-hidden="true"></div>
 
             <div class="tile tile--surface tile--sm grid-table__row-start"><p>As a <strong>busy user on the go</strong>, I want to have the <strong>main facts</strong> first and decide what I want to know more about.</p></div>
-            <div class="tile tile--outline tile--sm" data-label="Requirements NEED"><p>Organise content to show <strong>quick facts</strong> first.</p></div>
+            <div class="tile tile--outline tile--sm" data-label="Requirements (need)"><p>Organise content to show <strong>quick facts</strong> first.</p></div>
             <div class="grid-table__gap" aria-hidden="true"></div>
 
             <div class="tile tile--surface tile--sm grid-table__row-start"><p>As a <strong>user</strong>, I want to <strong>filter</strong> out material according to theme/time period.</p></div>
             <div class="grid-table__gap" aria-hidden="true"></div>
-            <div class="tile tile--surface tile--sm" data-label="Requirements WANT"><div class="prose"><p><strong>Categorize</strong> content according to themes and/or time period.</p><p>Introduce <strong>filter options</strong> in lists and on the map.</p></div></div>
+            <div class="tile tile--surface tile--sm" data-label="Requirements (want)"><div class="prose"><p><strong>Categorize</strong> content according to themes and/or time period.</p><p>Introduce <strong>filter options</strong> in lists and on the map.</p></div></div>
 
             <div class="tile tile--surface tile--sm grid-table__row-start"><p>As a <strong>curious user</strong>, I want to be able to <strong>search</strong> for a specific address to see if there is a picture available.</p></div>
-            <div class="tile tile--outline tile--sm" data-label="Requirements NEED"><p>Add versatile <strong>search function.</strong></p></div>
+            <div class="tile tile--outline tile--sm" data-label="Requirements (need)"><p>Add versatile <strong>search function.</strong></p></div>
             <div class="grid-table__gap" aria-hidden="true"></div>
 
             <div class="tile tile--surface tile--sm grid-table__row-start"><p>As a <strong>returning user</strong>, I would like to access my <strong>bookmarked</strong> places and share them.</p></div>
-            <div class="tile tile--outline tile--sm" data-label="Requirements NEED"><p>Formal <strong>referencing</strong> of all material, to protect property rights.</p></div>
-            <div class="tile tile--surface tile--sm" data-label="Requirements WANT"><p>Add more <strong>links</strong> for further reading</p></div>
+            <div class="tile tile--outline tile--sm" data-label="Requirements (need)"><p>Formal <strong>referencing</strong> of all material, to protect property rights.</p></div>
+            <div class="tile tile--surface tile--sm" data-label="Requirements (want)"><p>Add more <strong>links</strong> for further reading</p></div>
 
             <div class="tile tile--surface tile--sm grid-table__row-start"><p>As a <strong>curious user</strong>, I would like to be <strong>notified</strong> when I am close to a place that might interest me.</p></div>
-            <div class="tile tile--outline tile--sm" data-label="Requirements NEED"><div class="prose"><p>Send <strong>notification</strong> when a point of interest is near</p><p>Start <strong>game mode</strong> to find the right spot</p><p><strong>AR</strong> images to several locations</p></div></div>
-            <div class="tile tile--surface tile--sm" data-label="Requirements WANT"><div class="prose"><p>Collect interest of users in database</p><p><strong>Geolocation</strong> of user if allowed</p></div></div>
+            <div class="tile tile--outline tile--sm" data-label="Requirements (need)"><div class="prose"><p>Send <strong>notification</strong> when a point of interest is near</p><p>Start <strong>game mode</strong> to find the right spot</p><p><strong>AR</strong> images to several locations</p></div></div>
+            <div class="tile tile--surface tile--sm" data-label="Requirements (want)"><div class="prose"><p>Collect interest of users in database</p><p><strong>Geolocation</strong> of user if allowed</p></div></div>
           </div>
         </section>
 
-        <section class="cs-section" id="design-goals" data-toc="Design Goals">
-          <header class="cs-head"><p class="eyebrow">Design Goals</p><h2>A powerful yet simple platform that makes exploring history engaging and accessible.</h2></header>
+        <section class="cs-section" id="design-goals" data-toc="Design goals">
+          <header class="cs-head"><p class="eyebrow">Design goals</p><h2>A powerful yet simple platform that makes exploring history engaging and accessible</h2></header>
           <div class="tile cs-narrow"><p class="tile__lead">The goal is to create a platform that would serve both historical institutions achieve their educational goals, and make learning history more accessible:</p></div>
           <div class="cols-2 cs-narrow">
-            <div class="stack stack--tight"><h3 class="tile__title">Digital Catalogue</h3><p>It will function as an expanding geo-located digital catalogue for historical imagery that are in process of digitisation.</p></div>
-            <div class="stack stack--tight"><h3 class="tile__title">Narrative-Driven</h3><p>With curated content from trusted institutions, it will offer users a narrative-driven experience.</p></div>
-            <div class="stack stack--tight"><h3 class="tile__title">Progressive Disclosure</h3><p>The design focuses on progressive disclosure, making historical information less intimidating and more engaging.</p></div>
-            <div class="stack stack--tight"><h3 class="tile__title">On-the-go Knowledge</h3><p>Users can connect their real-world experiences with the city’s historical layers, learning as they explore.</p></div>
+            <div class="stack stack--tight"><h3 class="tile__title">Digital catalogue</h3><p>It will function as an expanding geo-located digital catalogue for historical imagery that are in process of digitisation.</p></div>
+            <div class="stack stack--tight"><h3 class="tile__title">Narrative-driven</h3><p>With curated content from trusted institutions, it will offer users a narrative-driven experience.</p></div>
+            <div class="stack stack--tight"><h3 class="tile__title">Progressive disclosure</h3><p>The design focuses on progressive disclosure, making historical information less intimidating and more engaging.</p></div>
+            <div class="stack stack--tight"><h3 class="tile__title">On-the-go knowledge</h3><p>Users can connect their real-world experiences with the city’s historical layers, learning as they explore.</p></div>
           </div>
         </section>
 
-        <section class="cs-section" id="mvp" data-toc="MVP &amp; User Flows">
+        <section class="cs-section" id="mvp" data-toc="MVP &amp; user flows">
           <div class="stack">
-            <header class="cs-head"><p class="eyebrow">MVP &amp; User Flows</p><h2>Making Extensive Data Accessible and Easy to Navigate</h2></header>
+            <header class="cs-head"><p class="eyebrow">MVP &amp; user flows</p><h2>Making extensive data accessible and easy to navigate</h2></header>
             <div class="prose"><p>Based on research insights and goals, I chose <strong>4 standardised formats</strong> to present information, ensuring history is easy and accessible to access:</p></div>
           </div>
           <div class="concept__row concept__row--center">
             <ul class="formats">
               <li class="is-open"><b><img src="assets/img/onsite-format-sites.png" alt="" width="40" height="40">Sites</b><p>Curated by partner institutions, stories offer bite-sized narratives tied to specific locations, making history digestible and engaging.</p></li>
               <li><b><img src="assets/img/onsite-format-stories.png" alt="" width="40" height="40">Stories</b></li>
-              <li><b><img src="assets/img/onsite-format-audio.png" alt="" width="40" height="40">Audio Tours</b></li>
-              <li><b><img src="assets/img/onsite-format-ar.png" alt="" width="40" height="40">Augmented Reality</b></li>
+              <li><b><img src="assets/img/onsite-format-audio.png" alt="" width="40" height="40">Audio tours</b></li>
+              <li><b><img src="assets/img/onsite-format-ar.png" alt="" width="40" height="40">Augmented reality</b></li>
             </ul>
             <video class="cs-screen" src="assets/video/onsite-site.mp4" width="548" height="976" muted loop playsinline preload="metadata" data-autoplay aria-label="Prototype scrolling through the Bethanien site page: photo, related places, quick facts and a fun fact"></video>
           </div>
           <div class="stack">
-            <h3 class="cs-subhead">Diagram of User Flows</h3>
+            <h3 class="cs-subhead">Diagram of user flows</h3>
             <div class="prose"><p>By integrating user flows from the stories, I designed a navigation system that handles extensive content. The Home screen is centered on a versatile map-based search, allowing results to be viewed as a list or on the map, with easy access to bookmarked content.</p></div>
           </div>
           <div class="cs-media">
@@ -236,8 +234,8 @@
           </div>
         </section>
 
-        <section class="cs-section" id="testing" data-toc="Usability Testing">
-          <header class="cs-head"><p class="eyebrow">Usability Testing</p><h2>Assessing first-time users' ability to navigate and easily access content</h2></header>
+        <section class="cs-section" id="testing" data-toc="Usability testing">
+          <header class="cs-head"><p class="eyebrow">Usability testing</p><h2>Assessing first-time users' ability to navigate and easily access content</h2></header>
           <div class="concept__row concept__row--thumb concept__row--center">
             <div class="stack">
               <div class="prose"><p>I aimed to see if users could easily navigate the app and find content, testing key functionalities to identify any pain points or areas of confusion:</p></div>
@@ -257,7 +255,7 @@
             </div>
             <div class="stack">
               <h3 class="icon-head"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="2"/><path d="m10.5 16.5 4 4 7-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Solution</h3>
-              <div class="prose"><p>Add <strong>Location</strong> icon near the map navigation. Mark the position on the map and the direction that the phone is pointing.</p><p>Include <strong>List/Map of nearby content</strong> in the Search menu before typing, making the Near You menu redundant.</p></div>
+              <div class="prose"><p>Add <strong>Location</strong> icon near the map navigation. Mark the position on the map and the direction that the phone is pointing.</p><p>Include <strong>List/map of nearby content</strong> in the Search menu before typing, making the Near You menu redundant.</p></div>
             </div>
             <div class="stack">
               <h3 class="icon-head"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="2"/><path d="M12.5 12.5a3.5 3.5 0 1 1 5 3.2c-1 .5-1.5 1.2-1.5 2.3v.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="22.5" r="1.3" fill="currentColor"/></svg>Problem</h3>
@@ -265,7 +263,7 @@
             </div>
             <div class="stack">
               <h3 class="icon-head"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="2"/><path d="m10.5 16.5 4 4 7-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Solution</h3>
-              <div class="prose"><p>Include <strong>List/Map view</strong> options in search results. Filter feature reserved for the search results.</p><p><strong>Add label</strong> and information when listing stories to attract interest.</p></div>
+              <div class="prose"><p>Include <strong>List/map view</strong> options in search results. Filter feature reserved for the search results.</p><p><strong>Add label</strong> and information when listing stories to attract interest.</p></div>
             </div>
             <div class="stack">
               <h3 class="icon-head"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="2"/><path d="M12.5 12.5a3.5 3.5 0 1 1 5 3.2c-1 .5-1.5 1.2-1.5 2.3v.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="22.5" r="1.3" fill="currentColor"/></svg>Problem</h3>
@@ -285,7 +283,7 @@
               <input type="range" min="0" max="100" value="50" aria-label="Location icon: drag to compare before and after">
             </div>
             <div class="stack">
-              <div class="tile"><p class="t-small">Location Icon</p><p>To center map, the Location Icon is added. Previously being used as Near You, that now migrates to Search screen. The perspective direction has been added, as well as a "Explore Area" function.</p></div>
+              <div class="tile"><p class="t-small">Location icon</p><p>To center map, the Location icon is added. Previously being used as Near You, that now migrates to Search screen. The perspective direction has been added, as well as a "Explore Area" function.</p></div>
             </div>
           </div>
           <div class="compare-row">
@@ -296,7 +294,7 @@
               <input type="range" min="0" max="100" value="50" aria-label="Bookmarks: drag to compare before and after">
             </div>
             <div class="stack">
-              <div class="tile"><p class="t-small">Bookmarks</p><p>Saved locations goes from Hamburger side menu to main Navigation Bar.</p></div>
+              <div class="tile"><p class="t-small">Bookmarks</p><p>Saved locations goes from hamburger side menu to main navigation bar.</p></div>
             </div>
           </div>
           <div class="compare-row">
@@ -307,15 +305,15 @@
               <input type="range" min="0" max="100" value="50" aria-label="Search screen: drag to compare before and after">
             </div>
             <div class="stack">
-              <div class="tile"><p class="t-small">List/Map Near You</p><p>Near You list migrates to the search screen, and direct link to their location on the Map is added.</p></div>
-              <div class="tile"><p class="t-small">Filtering and Distances</p><p>The filtering is reserved for search results. The user can filter by type of content or distance to live location.</p></div>
+              <div class="tile"><p class="t-small">List/map near you</p><p>Near You list migrates to the search screen, and direct link to their location on the Map is added.</p></div>
+              <div class="tile"><p class="t-small">Filtering and distances</p><p>The filtering is reserved for search results. The user can filter by type of content or distance to live location.</p></div>
             </div>
           </div>
         </section>
 
-        <section class="cs-section" id="style-guide" data-toc="UI Style Kit">
+        <section class="cs-section" id="style-guide" data-toc="UI style kit">
           <div class="stack">
-            <header class="cs-head"><p class="eyebrow">UI Style Guide</p><h2>A Berlin-inspired, bold, clear, and content-friendly design system</h2></header>
+            <header class="cs-head"><p class="eyebrow">UI style guide</p><h2>A Berlin-inspired, bold, clear, and content-friendly design system</h2></header>
             <div class="prose"><p>The design system was inspired by Berlin's urban landscape. Bold, clear visuals with a touch of orange echo the city’s recognisable elements, ensuring the app remains visually appealing while accommodating large amounts of content.</p></div>
           </div>
           <div class="cols-3 cols-3--keep">
@@ -334,8 +332,8 @@
           </div>
         </section>
 
-        <section class="cs-section" id="final-design" data-toc="Final Design">
-          <header class="cs-head"><p class="eyebrow">Final Design</p><h2>Integrating learnings to create a proposal to be validated</h2></header>
+        <section class="cs-section" id="final-design" data-toc="Final design">
+          <header class="cs-head"><p class="eyebrow">Final design</p><h2>Integrating learnings to create a proposal to be validated</h2></header>
           <iframe class="cs-embed" src="https://embed.figma.com/proto/evkLkITTCJ3cr9whbXAGDL/On-Site?page-id=0%3A1&amp;node-id=1449-4897&amp;node-type=frame&amp;viewport=1080%2C1386%2C0.14&amp;scaling=scale-down&amp;content-scaling=fixed&amp;starting-point-node-id=443%3A1531&amp;embed-host=share" title="On Site prototype in Figma" loading="lazy" allowfullscreen></iframe>
           <div class="cs-media">
             <img src="assets/img/onsite-final.jpg" alt="Final On Site screens: the side menu, the map Home, search results, bookmarks and a site page" width="1960" height="955" loading="lazy" data-zoom>
@@ -359,7 +357,9 @@
   <section data-more-projects></section>
   <div data-footer></div>
 
-  <script src="js/projects.js?v=20261118c"></script>
-  <script src="js/site.js?v=20261118c"></script>
+  <script src="js/projects.js?v=20261126f"></script>
+  <script src="js/site.js?v=20261126f"></script>
+  <script data-goatcounter="https://ivan-alfonsoburgos.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

@@ -10,10 +10,8 @@
   <link rel="icon" href="assets/img/favicon-light.png" media="(prefers-color-scheme: light)">
   <link rel="icon" href="assets/img/favicon-dark.png" media="(prefers-color-scheme: dark)">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="css/style.css?v=20261118c">
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css?v=20261126f">
   <script>document.documentElement.classList.add("js")</script>
 </head>
 <body data-page="project" data-project="aside">
@@ -28,8 +26,8 @@
       </div>
 
       <dl class="facts">
-        <div><dt>Type</dt><dd>Concept Project</dd></div>
-        <div><dt>Category</dt><dd>Fin App</dd></div>
+        <div><dt>Type</dt><dd>Concept project</dd></div>
+        <div><dt>Category</dt><dd>Finance app</dd></div>
         <div><dt>Timeframe</dt><dd>2 weeks</dd></div>
         <div><dt>Tools</dt><dd>Figma</dd></div>
       </dl>
@@ -52,15 +50,15 @@
         <section class="cs-section" id="problem" data-toc="Problem">
           <header class="cs-head"><p class="eyebrow">Problem</p><h2>Striving for consistency and clarity</h2></header>
           <div class="cols-2 cols--equal cs-narrow">
-            <div class="tile tile--drs"><p class="tile__big">1</p><p>Overwhelm from <strong>complexity</strong>, the <strong>amount of information</strong> and the <strong>technical jargon</strong> used</p></div>
-            <div class="tile tile--drs"><p class="tile__big">2</p><p>Difficulty identifying <strong>spending patterns</strong>.</p></div>
-            <div class="tile tile--drs"><p class="tile__big">3</p><p><strong>Lack of time</strong> for money management</p></div>
-            <div class="tile tile--drs"><p class="tile__big">4</p><p>Limited <strong>financial literacy</strong> and advice</p></div>
+            <div class="tile tile--drs"><span class="ring">1</span><p>Overwhelm from <strong>complexity</strong>, the <strong>amount of information</strong> and the <strong>technical jargon</strong> used</p></div>
+            <div class="tile tile--drs"><span class="ring">2</span><p>Difficulty identifying <strong>spending patterns</strong>.</p></div>
+            <div class="tile tile--drs"><span class="ring">3</span><p><strong>Lack of time</strong> for money management</p></div>
+            <div class="tile tile--drs"><span class="ring">4</span><p>Limited <strong>financial literacy</strong> and advice</p></div>
           </div>
         </section>
 
-        <section class="cs-section" id="research" data-toc="User Research">
-          <header class="cs-head"><p class="eyebrow">User Research</p><h2>Uncovering Financial Habits, Pain Points, and Unique Saving Strategies</h2></header>
+        <section class="cs-section" id="research" data-toc="User research">
+          <header class="cs-head"><p class="eyebrow">User research</p><h2>Uncovering financial habits, pain points and unique saving strategies</h2></header>
           <div class="tile cs-narrow">
             <img class="tile__icon tile__icon--sm" src="assets/img/ux-icon-question.png" alt="" width="60" height="60" loading="lazy">
             <p style="font-weight:500">The goal of the research is to understand the <strong>goals</strong> and <strong>pain points</strong> of users with varying levels of <strong>financial literacy</strong> as they manage their personal finances. I am looking to inquire what <strong>tools</strong>, digital or analog, if any, do they use to keep track of their finances.</p>
@@ -69,7 +67,7 @@
             <p>I target a diverse group of participants with different financial knowledge levels, income brackets, and financial management habits. I specifically began by exploring users’ current financial behaviors, their motivations for saving, and the challenges they face. The 10 Interviews were scheduled in 3 separate days, some performed online, and some in person.</p>
           </div>
 
-          <h3 class="cs-subhead">Research Results</h3>
+          <h3 class="cs-subhead">Research results</h3>
           <div class="cols-2 cols--equal">
             <div class="tile tile--surface">
               <img class="tile__icon tile__icon--sm" src="assets/img/ux-icon-patterns.png" alt="" width="60" height="60" loading="lazy">
@@ -82,7 +80,7 @@
             </div>
             <div class="tile tile--surface">
               <img class="tile__icon tile__icon--sm" src="assets/img/ux-icon-pain.png" alt="" width="60" height="60" loading="lazy">
-              <h4 class="tile__lead">Pain Points</h4>
+              <h4 class="tile__lead">Pain points</h4>
               <div class="prose">
                 <p>Difficulty maintaining a <strong>consistent savings routine</strong>.</p>
                 <p>Struggles in identifying areas where expenses can be reduced.</p>
@@ -92,7 +90,7 @@
             </div>
             <div class="tile tile--surface">
               <img class="tile__icon tile__icon--sm" src="assets/img/ux-icon-findings.png" alt="" width="60" height="60" loading="lazy">
-              <h4 class="tile__lead">Surprising Findings</h4>
+              <h4 class="tile__lead">Surprising findings</h4>
               <div class="prose">
                 <p>Some users use separate bank accounts to “<strong>hide</strong>” money from themselves as a saving strategy.</p>
                 <p>Recurring transfers to investment accounts are often used as a "<strong>forced</strong>" savings method.</p>
@@ -101,7 +99,7 @@
             </div>
             <div class="tile tile--surface">
               <img class="tile__icon tile__icon--sm" src="assets/img/ux-icon-goals.png" alt="" width="60" height="60" loading="lazy">
-              <h4 class="tile__lead">Goals Mentioned</h4>
+              <h4 class="tile__lead">Goals mentioned</h4>
               <div class="prose">
                 <p>Users want a clear, easy-to-understand <strong>overview</strong> of their spending.</p>
                 <p>Desire for <strong>automation</strong> in saving and budgeting.</p>
@@ -111,16 +109,16 @@
             </div>
           </div>
 
-          <h3 class="cs-subhead">User Needs and Requirements</h3>
+          <h3 class="cs-subhead">User needs and requirements</h3>
           <div class="grid-table cs-narrow" style="--cols:2">
             <div class="tile tile--surface tile--sm grid-table__row-start"><p>As a <strong>new user</strong>, I need to be able to <strong>create a profile</strong>, so that the financial advice I receive is personalised.</p></div>
             <div class="tile tile--sm"><p class="tile__lead">Requirements</p><div class="prose"><ul><li>Onboarding with link to bank and first saving plan.</li></ul></div></div>
 
             <div class="tile tile--surface tile--sm grid-table__row-start"><p>As a <strong>money-saver</strong>, I need to input my <strong>income</strong> and <strong>expenses</strong> to get an <strong>overview</strong> of my finances.</p></div>
-            <div class="tile tile--sm"><p class="tile__lead">Requirements</p><div class="prose"><ul><li>Direct link to bank.</li><li>Manual input of Input and Spending.</li></ul></div></div>
+            <div class="tile tile--sm"><p class="tile__lead">Requirements</p><div class="prose"><ul><li>Direct link to bank.</li><li>Manual input of income and spending.</li></ul></div></div>
 
             <div class="tile tile--surface tile--sm grid-table__row-start"><p>As a <strong>user</strong>, I want to see a <strong>dashboard</strong> of my finances clearly and visually, so that I can see how much I am spending on what <strong>at a glance</strong>.</p></div>
-            <div class="tile tile--sm"><p class="tile__lead">Requirements</p><div class="prose"><ul><li>Dashboard as Homepage, with period's balance and overview of budget.</li></ul></div></div>
+            <div class="tile tile--sm"><p class="tile__lead">Requirements</p><div class="prose"><ul><li>Dashboard as homepage, with period's balance and overview of budget.</li></ul></div></div>
 
             <div class="tile tile--surface tile--sm grid-table__row-start"><p>As a <strong>user</strong>, I want to see how my finances and savings have changed over time to <strong>stay on track</strong>.</p></div>
             <div class="tile tile--sm"><p class="tile__lead">Requirements</p><div class="prose"><ul><li>Insights, Most common expenses, Advices, crossed with news and financial advices from experts.</li></ul></div></div>
@@ -131,11 +129,11 @@
         </section>
 
         <section class="cs-section" id="solution" data-toc="Solution">
-          <header class="cs-head"><p class="eyebrow">Solution</p><h2>A powerful yet simple platform that makes exploring history engaging and accessible.</h2></header>
+          <header class="cs-head"><p class="eyebrow">Solution</p><h2>A simple app that turns saving into visible progress</h2></header>
           <div class="tile cs-narrow">
             <div class="prose">
               <p><strong>Simplicity</strong> and <strong>clarity</strong> are prioritised throughout the product.</p>
-              <p><strong>Savings Plans</strong> are the focus, helping users link numbers to real-life goals.</p>
+              <p><strong>Savings plans</strong> are the focus, helping users link numbers to real-life goals.</p>
               <p>Navigation is kept <strong>minimal</strong> for ease of use.</p>
               <p>Consistent <strong>color coding</strong> for Income, Expenses, and Savings ensures clarity.</p>
               <p><strong>Insights and tips</strong> are integrated where needed to improve saving habits.</p>
@@ -151,15 +149,15 @@
               <img src="assets/img/aside-phone-2.jpg" alt="Aside analytics on a phone: a monthly bar chart of income, expenses and savings" width="442" height="884" loading="lazy" style="width:min(221px, 100%); align-self:center">
             </div>
             <div class="stack">
-              <div class="tile"><div class="step" style="gap:16px; align-items:center"><span class="ring">3</span><h3 class="tile__lead">Saving Plans</h3></div><p class="t-small">Overview of current goals and status, with a simple, intuitive process for creating new goals.</p></div>
+              <div class="tile"><div class="step" style="gap:16px; align-items:center"><span class="ring">3</span><h3 class="tile__lead">Saving plans</h3></div><p class="t-small">Overview of current goals and status, with a simple, intuitive process for creating new goals.</p></div>
               <img src="assets/img/aside-phone-3.jpg" alt="An Aside saving plan for a trip to Mexico on a phone, with progress, deadline and saving options" width="442" height="884" loading="lazy" style="width:min(221px, 100%); align-self:center">
             </div>
           </div>
         </section>
 
-        <section class="cs-section" id="user-flows" data-toc="User Flows">
+        <section class="cs-section" id="user-flows" data-toc="User flows">
           <div class="stack">
-            <header class="cs-head"><p class="eyebrow">User Flows</p><h2>A minimal and intuitive navigation</h2></header>
+            <header class="cs-head"><p class="eyebrow">User flows</p><h2>A minimal and intuitive navigation</h2></header>
             <div class="prose"><p>I focused on creating the most straightforward way for users to create new saving plans and easily access the information they need. Since the app's main focus is on saving plans, the statistics are placed in their own dedicated section, directly from the main navigation.</p></div>
           </div>
           <div class="cs-media">
@@ -167,9 +165,9 @@
           </div>
         </section>
 
-        <section class="cs-section" id="first-prototype" data-toc="First Prototype">
+        <section class="cs-section" id="first-prototype" data-toc="First prototype">
           <div class="stack">
-            <header class="cs-head"><p class="eyebrow">First Prototype</p><h2>Wireframing for simplicity</h2></header>
+            <header class="cs-head"><p class="eyebrow">First prototype</p><h2>Wireframing for simplicity</h2></header>
             <div class="prose"><p>I concentrated on presenting the data in a simple, clear way based on user stories, and designed the flow for creating new saving plans to be supportive without overwhelming the user. Several data visualization and chronological navigation patterns were explored before finalizing the current design.</p></div>
           </div>
           <img src="assets/img/aside-prototype.gif" alt="The first wireframe prototype, cycling through the dashboard, analytics and saving plan screens" width="148" height="489" loading="lazy" style="width:min(222px, 100%); align-self:center">
@@ -183,24 +181,24 @@
           </div>
         </section>
 
-        <section class="cs-section" id="testing" data-toc="Usability Testing" style="--icon:#f45336">
+        <section class="cs-section" id="testing" data-toc="Usability testing" style="--icon:#f45336">
           <div class="stack">
-            <header class="cs-head"><p class="eyebrow">Usability Testing</p><h2>Simplifying the savings plan setup for new users</h2></header>
-            <div class="prose"><p>To test the main feature I explored how new users approach setting up a Savings Plan within the app. The goal was to evaluate the ease of use and clarity of the process, focusing on users' understanding of key features.</p></div>
+            <header class="cs-head"><p class="eyebrow">Usability testing</p><h2>Simplifying the savings plan setup for new users</h2></header>
+            <div class="prose"><p>To test the main feature I explored how new users approach setting up a savings plan within the app. The goal was to evaluate the ease of use and clarity of the process, focusing on users' understanding of key features.</p></div>
           </div>
-          <div class="tile cs-narrow"><p class="t-small">Scenario</p><p class="tile__lead">You're a new user, and you would like to set up a new Savings Plan. How would you do it?</p></div>
+          <div class="tile cs-narrow"><p class="t-small">Scenario</p><p class="tile__lead">You're a new user, and you would like to set up a new savings plan. How would you do it?</p></div>
           <div class="grid-table" style="--cols:3; gap:24px 40px">
-            <p class="grid-table__head icon-head"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="2"/><path d="M12.5 12.5a3.5 3.5 0 1 1 5 3.2c-1 .5-1.5 1.2-1.5 2.3v.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="22.5" r="1.3" fill="currentColor"/></svg>Painpoints</p>
+            <p class="grid-table__head icon-head"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="2"/><path d="M12.5 12.5a3.5 3.5 0 1 1 5 3.2c-1 .5-1.5 1.2-1.5 2.3v.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="22.5" r="1.3" fill="currentColor"/></svg>Pain points</p>
             <p class="grid-table__head icon-head"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 4 29 27H3L16 4Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M16 13v6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="23" r="1.3" fill="currentColor"/></svg>Priority</p>
             <p class="grid-table__head icon-head"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="2"/><path d="m10.5 16.5 4 4 7-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Recommendation</p>
 
             <p class="grid-table__row-start" data-label="Painpoint">Users were confused by the <strong>color scheme</strong>, expecting it to have more meaning.</p>
-            <p data-label="Priority"><strong style="font-size:20px; margin-right:12px">2</strong>Moderate / High</p>
+            <p data-label="Priority"><strong style="font-size:20px; margin-right:12px">2</strong>Moderate / high</p>
             <p data-label="Recommendation">The color scheme is overwhelming and disrupts user flow. Use <strong>more neutrals</strong> and apply tertiary colors with <strong>lower opacity.</strong></p>
 
             <p class="grid-table__row-start" data-label="Painpoint">Users wanted <strong>more detail</strong> on what was being deducted into savings accounts.</p>
-            <p data-label="Priority"><strong style="font-size:20px; margin-right:12px">2</strong>Moderate / High</p>
-            <p data-label="Recommendation">A <strong>screen is missing</strong> for additional details on <strong>recurring transfers</strong>. Add <strong>feedback</strong> for Saving Plans linked to specific goals.</p>
+            <p data-label="Priority"><strong style="font-size:20px; margin-right:12px">2</strong>Moderate / high</p>
+            <p data-label="Recommendation">A <strong>screen is missing</strong> for additional details on <strong>recurring transfers</strong>. Add <strong>feedback</strong> for saving plans linked to specific goals.</p>
           </div>
           <div class="cols-3 cols-3--stack-narrow" style="row-gap:40px">
             <blockquote class="quote">“It looks very nice, I like this first visualization. They make it pop and easy to read the information.”</blockquote>
@@ -212,8 +210,8 @@
           </div>
         </section>
 
-        <section class="cs-section" id="final-design" data-toc="Final Design">
-          <header class="cs-head"><p class="eyebrow">Final Design</p><h2>Balancing clarity and friendliness</h2></header>
+        <section class="cs-section" id="final-design" data-toc="Final design">
+          <header class="cs-head"><p class="eyebrow">Final design</p><h2>Balancing clarity and friendliness</h2></header>
           <div class="cs-media cs-pair">
             <img src="assets/img/aside-final.jpg" alt="Two hands hold a phone showing the Aside dashboard" width="1964" height="1372" loading="lazy">
             <img src="assets/img/aside-final-phone.jpg" alt="An Aside saving plan on a tilted phone, on dark blue" width="977" height="686" loading="lazy">
@@ -265,7 +263,7 @@
           <iframe class="cs-embed" style="--embed-h:533px" src="https://embed.figma.com/proto/fQxM6TMrMLu9Ixps6pRVG7/Aside?node-id=1-230&amp;node-type=frame&amp;scaling=scale-down&amp;content-scaling=responsive&amp;page-id=0%3A1&amp;starting-point-node-id=1%3A230&amp;embed-host=share" title="Aside savings prototype in Figma" loading="lazy" allowfullscreen></iframe>
 
           <div class="stack">
-            <h3 class="cs-subhead">Responsive and Adaptable</h3>
+            <h3 class="cs-subhead">Responsive and adaptable</h3>
             <p style="max-width:300px">The modular UI design ensures easy adaptation to various screen sizes. Larger screens offer new layout options and expanded possibilities for the dashboard.</p>
           </div>
           <div class="cs-media">
@@ -291,7 +289,9 @@
   <section data-more-projects></section>
   <div data-footer></div>
 
-  <script src="js/projects.js?v=20261118c"></script>
-  <script src="js/site.js?v=20261118c"></script>
+  <script src="js/projects.js?v=20261126f"></script>
+  <script src="js/site.js?v=20261126f"></script>
+  <script data-goatcounter="https://ivan-alfonsoburgos.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

@@ -280,12 +280,12 @@
     footer.innerHTML =
       '<div class="footer__inner">' +
       '<div class="footer__hello">' +
-      '<h2 class="t-page">Say Hello</h2>' +
+      '<h2 class="t-page">Say hello</h2>' +
       '<p class="t-small"><a href="mailto:' + SITE.email + '">Get in touch↗</a> to discuss how I could be a great addition to your team.</p>' +
       "</div>" +
       '<div class="footer__contact">' +
-      '<div><p class="t-small">Send me a Message</p><p class="t-lead"><a href="mailto:' + SITE.email + '">' + esc(SITE.email) + "</a></p></div>" +
-      '<div><p class="t-small">Or connect with me on Socials</p>' +
+      '<div><p class="t-small">Send me a message</p><p class="t-lead"><a href="mailto:' + SITE.email + '">' + esc(SITE.email) + "</a></p></div>" +
+      '<div><p class="t-small">Or connect with me on socials</p>' +
       SITE.socials.map(function (s) {
         return '<p class="t-lead"><a href="' + s.href + '" target="_blank" rel="noopener">' + esc(s.label) + "</a></p>";
       }).join("") +

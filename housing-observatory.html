@@ -11,10 +11,8 @@
   <link rel="icon" href="assets/img/favicon-light.png" media="(prefers-color-scheme: light)">
   <link rel="icon" href="assets/img/favicon-dark.png" media="(prefers-color-scheme: dark)">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="css/style.css?v=20261118c">
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css?v=20261126f">
   <script>document.documentElement.classList.add("js")</script>
 </head>
 <body data-page="project" data-project="housing-observatory">
@@ -30,8 +28,8 @@
       </div>
 
       <dl class="facts">
-        <div><dt>Type</dt><dd>Mentorship Project</dd></div>
-        <div><dt>Category</dt><dd>Urban Data</dd></div>
+        <div><dt>Type</dt><dd>Mentorship project</dd></div>
+        <div><dt>Category</dt><dd>Urban data</dd></div>
         <div><dt>Timeframe</dt><dd>10 weeks</dd></div>
         <div><dt>Tools</dt><dd>PostgreSQL, dbt, Tableau, Python, D3.js</dd></div>
       </dl>
@@ -53,9 +51,9 @@
         </section>
 
         <!-- Personas -->
-        <section class="cs-section" id="personas" data-toc="Personas &amp; Questions">
+        <section class="cs-section" id="personas" data-toc="Personas &amp; questions">
           <div class="stack">
-            <header class="cs-head"><p class="eyebrow">Personas &amp; Questions</p><h2>Who is it for?</h2></header>
+            <header class="cs-head"><p class="eyebrow">Personas &amp; questions</p><h2>Who is it for?</h2></header>
             <div class="prose">
               <p>Three personas shaped every analytical and design decision in the project. Each one arrives at the dashboard with a different stake in the housing market and a different question the tool is designed to answer.</p>
               <p>Every design decision (every chart type, every metric, every callout) was tested against one of their three questions.</p>
@@ -65,7 +63,7 @@
             <article class="persona" style="--accent:#c8440a">
               <div>
                 <span class="persona__num">01</span>
-                <h3 class="persona__name">The Newcomer</h3>
+                <h3 class="persona__name">The newcomer</h3>
                 <p class="persona__desc">Arriving to a city they don’t know yet.</p>
               </div>
               <p class="persona__q">“Considering my income, which neighbourhood are affordable to rent, and how has it been changing?”</p>
@@ -73,7 +71,7 @@
             <article class="persona" style="--accent:#2952cc">
               <div>
                 <span class="persona__num">02</span>
-                <h3 class="persona__name">The Resident</h3>
+                <h3 class="persona__name">The resident</h3>
                 <p class="persona__desc">Already here. Deciding whether to keep renting or decide to buy.</p>
               </div>
               <p class="persona__q">“Does buying an apartment make sense for me here, or is the market pricing me out?”</p>
@@ -81,7 +79,7 @@
             <article class="persona" style="--accent:#1a6b5c">
               <div>
                 <span class="persona__num">03</span>
-                <h3 class="persona__name">The Researcher</h3>
+                <h3 class="persona__name">The researcher</h3>
                 <p class="persona__desc">Following the data to understand the market.</p>
               </div>
               <p class="persona__q">“Where is affordability eroding the fastest and which neighbourhoods show the highest indicators of displacement risk?”</p>
@@ -115,9 +113,9 @@
         </section>
 
         <!-- Engineering -->
-        <section class="cs-section cs-section--mid" id="engineering" data-toc="Engineering &amp; Architecture">
+        <section class="cs-section cs-section--mid" id="engineering" data-toc="Engineering &amp; architecture">
           <div class="stack">
-            <header class="cs-head"><p class="eyebrow">Engineering &amp; Architecture</p><h2>The Infrastructure Behind the Story</h2></header>
+            <header class="cs-head"><p class="eyebrow">Engineering &amp; architecture</p><h2>The infrastructure behind the story</h2></header>
             <div class="prose">
               <p>All sources were loaded into PostgreSQL with every column as text. Type casting and cleaning were deferred entirely to the transformation layer. Transformation ran in dbt, following a three-layer architecture.</p>
             </div>
@@ -144,8 +142,8 @@
         </section>
 
         <!-- Displacement Risk Score -->
-        <section class="cs-section" id="drs" data-toc="Original Methodology">
-          <header class="cs-head"><p class="eyebrow">Original Methodology</p><h2>The Displacement Risk Score</h2></header>
+        <section class="cs-section" id="drs" data-toc="Original methodology">
+          <header class="cs-head"><p class="eyebrow">Original methodology</p><h2>The Displacement Risk Score</h2></header>
           <div class="prose">
             <p>The most analytically original element is a composite neighbourhood-level indicator: the <strong>Displacement Risk Score (DRS)</strong>.</p>
             <p>It asks which neighbourhoods concentrate the conditions under which displacement is most likely to occur, a question no single dataset can answer alone.</p>
@@ -153,19 +151,19 @@
           </div>
           <div class="cols-2">
             <div class="tile tile--drs">
-              <p class="tile__big">1</p>
-              <div><p class="tile__title">Rent growth 2021–2024</p><p>The most direct signal of displacement pressure.</p></div>
+              <span class="ring">1</span>
+              <div><p class="tile__title">Rent growth 2021 to 2024</p><p>The most direct signal of displacement pressure.</p></div>
             </div>
             <div class="tile tile--drs">
-              <p class="tile__big">2</p>
+              <span class="ring">2</span>
               <div><p class="tile__title">Socioeconomic vulnerability</p><p>The ESIx 2022 z-score from the GSSA Berlin Senate capturing: income, employment, and social integration at neighbourhood level.</p></div>
             </div>
             <div class="tile tile--drs">
-              <p class="tile__big">3</p>
+              <span class="ring">3</span>
               <div><p class="tile__title">Unprotected tenure share</p><p>1 minus the combined social and municipal housing share. Residents outside the protected sector face full market exposure.</p></div>
             </div>
             <div class="tile tile--drs">
-              <p class="tile__big">4</p>
+              <span class="ring">4</span>
               <div><p class="tile__title">Residential instability</p><p>1 minus the normalised 5-year residency share. Low long-term residency signals a neighbourhood already in transition.</p></div>
             </div>
           </div>
@@ -176,8 +174,8 @@
         </section>
 
         <!-- Design -->
-        <section class="cs-section" id="design" data-toc="Design Process &amp; Decisions">
-          <header class="cs-head"><p class="eyebrow">Design Process &amp; Decisions</p><h2>One full story in four views</h2></header>
+        <section class="cs-section" id="design" data-toc="Design process &amp; decisions">
+          <header class="cs-head"><p class="eyebrow">Design process &amp; decisions</p><h2>One full story in four views</h2></header>
 
           <div class="cs-media" style="max-width:628px; border-radius:0">
             <img src="assets/img/ho-wireframes.gif" alt="The Property Market view evolving from a wireframe, through the Tableau dashboard, to the current web app" width="1100" height="1387" loading="lazy">
@@ -244,7 +242,9 @@
   <section data-more-projects></section>
   <div data-footer></div>
 
-  <script src="js/projects.js?v=20261118c"></script>
-  <script src="js/site.js?v=20261118c"></script>
+  <script src="js/projects.js?v=20261126f"></script>
+  <script src="js/site.js?v=20261126f"></script>
+  <script data-goatcounter="https://ivan-alfonsoburgos.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

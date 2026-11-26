@@ -12,10 +12,8 @@
   <link rel="icon" href="assets/img/favicon-light.png" media="(prefers-color-scheme: light)">
   <link rel="icon" href="assets/img/favicon-dark.png" media="(prefers-color-scheme: dark)">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="css/style.css?v=20261118c">
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css?v=20261126f">
   <script>document.documentElement.classList.add("js")</script>
 </head>
 <body data-page="home" data-nav-appear>
@@ -29,12 +27,12 @@
           <p class="available" data-appear="down"><span class="available__dot" aria-hidden="true"></span>Available for work</p>
 
           <div class="hero__copy" data-appear="right">
-            <h1 class="t-display">I’m Iván Alfonso Burgos, a data visualization designer with an analyst’s toolkit</h1>
+            <h1 class="t-display">I’m Iván Alfonso&nbsp;Burgos,<br>a data&nbsp;visualization designer with an analyst’s toolkit</h1>
             <p class="ticker" data-ticker>
-              <span class="ticker__line">– blending design, research and analytics.</span>
-              <span class="ticker__line">– equal parts detail-oriented and big-picture thinker.</span>
-              <span class="ticker__line">– taking a dataset from raw tables to a published story.</span>
-              <span class="ticker__line">– eager to apply my diverse skillset.</span>
+              <span class="ticker__line">Blending design, research and analytics.</span>
+              <span class="ticker__line">Turning public data into charts, maps and stories.</span>
+              <span class="ticker__line">Taking a dataset from raw tables to a published story.</span>
+              <span class="ticker__line">Grounded in architecture and urban research.</span>
             </p>
           </div>
 
@@ -59,7 +57,7 @@
       <section class="home-works" aria-labelledby="works-title">
         <div class="section-title">
           <p class="t-small">Overview</p>
-          <h2 class="t-h2" id="works-title">Selected Works</h2>
+          <h2 class="t-h2" id="works-title">Selected works</h2>
         </div>
         <div class="project-list project-list--grid" data-project-list></div>
         <div class="project-list__more"><a class="btn btn--outline" href="works.html">View all projects →</a></div>
@@ -88,7 +86,9 @@
 
   <div data-footer></div>
 
-  <script src="js/projects.js?v=20261118c"></script>
-  <script src="js/site.js?v=20261118c"></script>
+  <script src="js/projects.js?v=20261126f"></script>
+  <script src="js/site.js?v=20261126f"></script>
+  <script data-goatcounter="https://ivan-alfonsoburgos.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

@@ -13,10 +13,8 @@
   <title>Design System — I-AB</title>
   <link rel="icon" href="assets/img/favicon-light.png" media="(prefers-color-scheme: light)">
   <link rel="icon" href="assets/img/favicon-dark.png" media="(prefers-color-scheme: dark)">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="css/style.css?v=20261118c">
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css?v=20261126f">
   <script>document.documentElement.classList.add("js")</script>
   <style>
     /* Styles for this reference page only (prefixed ds-). The site's own components come from css/style.css. */
@@ -167,7 +165,7 @@
     .ds-dock {
       position: fixed; right: 20px; bottom: 20px; z-index: 60;
       display: flex; align-items: center; gap: 10px; padding: 10px 10px 10px 16px;
-      border-radius: 14px; background: var(--ink); color: #f4f4f4; box-shadow: var(--shadow-card-lg);
+      border-radius: 14px; background: var(--ink); color: #f4f4f4; box-shadow: var(--shadow-card);
       font-size: 14px;
     }
     .ds-dock button { height: 32px; padding: 0 12px; border: 0; border-radius: 8px; font-size: 13px; font-weight: 500; cursor: pointer; }
@@ -243,9 +241,9 @@
         </section>
 
         <section class="ds-section" id="t3" data-code="T3" data-ds-title="Typography" data-ds-group="Tokens">
-          <p class="ds-desc">Inter everywhere; weight carries the hierarchy (400 read · 500 UI · 600 headings · 700 logo). Georgia only for persona names. Specs on the left are measured live from each sample. Phone sizes: display 36, tagline 32, page title 28, lead 22.</p>
+          <p class="ds-desc">Inter everywhere, hosted with the site. Six sizes on a major-third scale (each 1.25× the one below): <b>13 · 16 · 20 · 25 · 31 · 39</b>, as the tokens <code>--text-sm</code> to <code>--text-2xl</code>. Weight carries the rest of the hierarchy (400 read · 500 UI · 600 headings · 700 logo). Georgia only for persona names. Specs on the left are measured live from each sample. On phones the hero headline, tagline, page title and leads step down one place on the scale.</p>
           <div class="ds-demo ds-demo--col" id="ds-type"></div>
-          <p class="ds-small">Two-tone lead: <code>&lt;p class="t-lead c-muted"&gt;&lt;span class="c-ink"&gt;Key sentence.&lt;/span&gt; The rest…&lt;/p&gt;</code>. Headings in sentence case; uppercase only via CSS on outline buttons, link-card labels and “Scroll for more”.</p>
+          <p class="ds-small">Two-tone lead: <code>&lt;p class="t-lead c-muted"&gt;&lt;span class="c-ink"&gt;Key sentence.&lt;/span&gt; The rest…&lt;/p&gt;</code>. Sentence case everywhere, including buttons, labels and tags. Proper names keep their capitals. Three small labels are set in capitals through CSS: outline buttons, link-card labels and “Scroll for more”.</p>
         </section>
 
         <section class="ds-section" id="t4" data-code="T4" data-ds-title="Spacing" data-ds-group="Tokens">
@@ -268,7 +266,7 @@
         </section>
 
         <section class="ds-section" id="t5" data-code="T5" data-ds-title="Radius" data-ds-group="Tokens">
-          <p class="ds-desc">Six radii; larger surfaces get larger corners.</p>
+          <p class="ds-desc">Three radii, as tokens. A corner nested inside another is the outer radius minus the gap between them; when the gap is at least as wide as the corner, as in every card with a picture (a 16 or 20px mat around a 16 corner), the picture takes the small radius, 8.</p>
           <div class="ds-demo" id="ds-radius"></div>
         </section>
 
@@ -277,7 +275,7 @@
           <div class="ds-demo ds-demo--bg">
             <div class="ds-elev"><i></i><b class="t-small">Border only (rest)</b><span class="ds-small"><code>1px --line</code></span></div>
             <div class="ds-elev"><i style="box-shadow: var(--shadow-card)"></i><b class="t-small">--shadow-card</b><span class="ds-small">Project + carousel card hover</span></div>
-            <div class="ds-elev"><i style="box-shadow: var(--shadow-card-lg)"></i><b class="t-small">--shadow-card-lg</b><span class="ds-small">Link card hover</span></div>
+            
             <div class="ds-elev"><i style="box-shadow: var(--shadow-menu); border-color: transparent; border-radius: 10px"></i><b class="t-small">--shadow-menu</b><span class="ds-small">Dropdown panel</span></div>
           </div>
         </section>
@@ -649,6 +647,22 @@
         <section class="ds-section" id="log" data-code="LOG" data-ds-title="Design changes" data-ds-group="Changelog">
           <p class="ds-desc">Newest first. Claude adds an entry here (and updates <code>DESIGN.md</code>) whenever the design changes.</p>
           <ol class="ds-log" id="ds-log">
+            <li data-date="2026-11-26">
+              <time>26 Nov 2026</time>
+              <ul>
+                <li><span class="ds-code">T3</span>Inter is now hosted with the site (<code>assets/fonts/inter-latin.woff2</code>) instead of loaded from Google Fonts: no request goes to Google.</li>
+                <li><span class="ds-code">T3</span>Six text sizes on a major-third scale: 13 · 16 · 20 · 25 · 31 · 39 (<code>--text-sm</code> to <code>--text-2xl</code>), with tighter line heights on the big sizes. Card summaries and fact values are now 16.</li>
+                <li><span class="ds-code">T3</span>Sentence case on every page, button, label and tag, including the Other Projects. Outline buttons, link-card labels and “Scroll for more” stay in capitals.</li>
+                <li><span class="ds-code">T1</span>One secondary grey, <code>--muted</code> <code>#6B6A66</code>, at least 4.7:1 on every background. <code>--soft</code> is gone; the hero tagline uses <code>--muted</code>.</li>
+                <li><span class="ds-code">T5</span>Three radii: 8, 16 and full. Cards with a picture keep their mat (20px, 16 on Other project cards), wider than the 16 corner, so the picture takes the small radius, 8.</li>
+                <li><span class="ds-code">T6</span>One hover shadow, <code>--shadow-card</code>, on every card; <code>--shadow-card-lg</code> is gone, so link cards lift like the others.</li>
+                <li><span class="ds-code">C1</span>A 24px fade from the page colour hangs under the nav bar, so content scrolling under it has no hard edge. The “Get in touch” button label is 14px (<code>--text-cta</code>), a little larger than the other buttons: the one size off the six-step scale. The button keeps its original size: 36 tall and at least 170 wide.</li>
+                <li><span class="ds-code">C14</span>Bare numbers became outlined rings (<code>.ring</code>); the arc list uses the same 40px ring. Filled accent badges stay for steps and annotations.</li>
+                <li><span class="ds-code">C5</span>Home hero: headline and tagline 4px apart (was 12) at line heights 1.1 and 1.2, and the tagline box is at least two lines tall instead of a fixed 108px, so no gap opens under it. Tagline lines are full sentences without a leading dash, in grey at the same size as the headline (39, 31 on phones); two junior-sounding lines replaced.</li>
+                <li><span class="ds-code">C15</span>About: the accordion opens with every answer showing, and the grey part of the intro is its own paragraph under the <code>&lt;h1&gt;</code>.</li>
+                <li>Uneven Ground figures run in one column at full width, each under a ringed title. Spotlight and Aside have their own Challenge and Solution headlines. Affordable for Whom? lists Python, Plotly and Streamlit as tools; Uneven Ground’s timeframe is 10 weeks. LinkedIn spelling fixed. Imprint has a fonts section and the name Iván, and no longer mentions Google Analytics. GoatCounter (cookieless) now counts visits on every page, and the Imprint describes it. On Site’s design-goals headline lost its final period.</li>
+              </ul>
+            </li>
             <li data-date="2026-11-18">
               <time>18 Nov 2026</time>
               <ul>
@@ -777,8 +791,8 @@
     document.getElementById("ds-toc").innerHTML = html;
   })();
   </script>
-  <script src="js/projects.js?v=20261118c"></script>
-  <script src="js/site.js?v=20261118c"></script>
+  <script src="js/projects.js?v=20261126f"></script>
+  <script src="js/site.js?v=20261126f"></script>
   <script>
   /* Reference-page behaviour: live token readouts, generated demos, notes and the section index. */
   (function () {
@@ -816,8 +830,7 @@
       ["--bg", "Page background, nav, dropdown trigger"],
       ["--surface", "Cards, dropdown panels, accordions"],
       ["--ink", "Primary text, dark button, footer"],
-      ["--muted", "Secondary text; second half of two-tone leads"],
-      ["--soft", "Hero tagline only"],
+      ["--muted", "The one secondary grey: descriptions, summaries, fact values, hero tagline, second half of two-tone leads"],
       ["--line", "Every border and divider"],
       ["--hover", "Hover backgrounds"],
       ["--active", "Current item (index link, dropdown)"],
@@ -855,20 +868,18 @@
 
     // --- T3 type specimens (specs measured live) ---
     var TYPE = [
-      ["Logo", ".logo", '<span class="logo">I-AB</span>'],
-      ["Hero headline", ".t-display", '<p class="t-display">I’m Iván Alfonso Burgos, a Data Analyst</p>'],
-      ["Hero tagline", ".ticker", '<p class="ticker" style="min-height:0">– blending design, research, and analytics.</p>'],
-      ["Page title", ".t-page", '<p class="t-page">Selected Works</p>'],
-      ["Section / card title", ".t-h2", '<p class="t-h2">Housing Observatory</p>'],
-      ["Lead", ".t-lead", '<p class="t-lead c-muted"><span class="c-ink">Key sentence in ink.</span> The rest in the secondary gray.</p>'],
-      ["Case-study heading", ".cs-head h2", '<header class="cs-head"><p class="eyebrow">Eyebrow · 14px</p><h2>Who is it for?</h2></header>'],
-      ["Question tile", ".tile__q", '<p class="tile__q">Who is actually being priced out?</p>'],
-      ["Case-study sub-heading", ".cs-subhead", '<p class="cs-subhead">Bringing the narrative to life</p>'],
-      ["Tile title", ".tile__title", '<p class="tile__title">Staging layers</p>'],
-      ["Body", "body / .prose", '<p class="t-body">Berlin has 3.8 million residents and roughly 85% of them rent.</p>'],
-      ["Small: eyebrows, UI, chips", ".t-small", '<p class="t-small">Overview · Selected Works · VIEW ALL PROJECTS</p>'],
-      ["Extra small: meta", ".t-xs", '<p class="t-xs">© 2026 Iván Alfonso Burgos · Berlin 19:49</p>'],
-      ["Persona name", ".persona__name", '<p class="persona__name">The Newcomer</p>']
+      ["2xl · 39 · logo", ".logo", '<span class="logo">I-AB</span>'],
+      ["2xl · 39 · hero headline", ".t-display", '<p class="t-display">I’m Iván Alfonso Burgos, a data visualization designer</p>'],
+      ["2xl · 39 · hero tagline", ".ticker", '<p class="ticker" style="min-height:0">Blending design, research and analytics.</p>'],
+      ["xl · 31 · page title", ".t-page", '<p class="t-page">Selected works</p>'],
+      ["lg · 25 · section and card title", ".t-h2", '<p class="t-h2">Housing Observatory</p>'],
+      ["lg · 25 · lead", ".t-lead", '<p class="t-lead c-muted"><span class="c-ink">Key sentence in ink.</span> The rest in the secondary grey.</p>'],
+      ["lg · 25 · case-study heading", ".cs-head h2", '<header class="cs-head"><p class="eyebrow">Eyebrow · 13</p><h2>Who is it for?</h2></header>'],
+      ["md · 20 · sub-heading, question", ".cs-subhead", '<p class="cs-subhead">Bringing the narrative to life</p>'],
+      ["base · 16 · tile title", ".tile__title", '<p class="tile__title">Staging layers</p>'],
+      ["base · 16 · body", "body / .prose", '<p class="t-body">Berlin has 3.8 million residents and roughly 85% of them rent.</p>'],
+      ["sm · 13 · labels, nav, buttons, chips, meta", ".t-small", '<p class="t-small">Overview · Selected works · <span style="text-transform:uppercase">View all projects</span></p>'],
+      ["lg · 25 · persona name (Georgia)", ".persona__name", '<p class="persona__name">The newcomer</p>']
     ];
     var typeBox = $("#ds-type");
     typeBox.innerHTML = TYPE.map(function (t, i) {
@@ -894,10 +905,11 @@
       return '<div class="ds-space"><span>' + v + 'px</span><i style="width:' + v * 3 + 'px"></i></div>';
     }).join("");
     $("#ds-radius").innerHTML = [
-      ["4", "Index links"], ["8", "Buttons, dropdown items, inner images"], ["10", "Dropdown panel"],
-      ["16", "Case cards, hero, media, accordion"], ["20", "Project/link cards, tiles, personas"], ["50%", "Badges, “+”, arrows"]
+      ["8", "--radius-sm: buttons, nav triggers, dropdown items, index links, pictures inside cards"],
+      ["16", "--radius-md: cards, panels, tiles, hero, media, lightbox"],
+      ["999", "--radius-full: chips, pills, badges, rings, round buttons"]
     ].map(function (r) {
-      return '<div class="ds-radius"><i style="border-radius:' + (r[0].indexOf("%") > -1 ? r[0] : r[0] + "px") + '"></i><b class="t-small" style="color:var(--ink)">' + r[0] + "</b>" + esc(r[1]) + "</div>";
+      return '<div class="ds-radius"><i style="border-radius:' + r[0] + 'px"></i><b class="t-small" style="color:var(--ink)">' + r[0] + "</b>" + esc(r[1]) + "</div>";
     }).join("");
 
     // --- T7 motion: live easing values + replay ---
@@ -959,7 +971,7 @@
       ["--muted", "--bg", false, "Secondary text on the page"],
       ["--muted", "--surface", false, "Descriptions on cards"],
       ["--muted", "--fact", false, "Quick-fact values"],
-      ["--soft", "--bg", true, "Hero tagline (38px)"],
+      ["--muted", "--hover", false, "Text on a hover background"],
       ["--footer-ink", "--footer", false, "Footer text"]
     ];
     $("#ds-contrast").innerHTML = rows.map(function (r) {

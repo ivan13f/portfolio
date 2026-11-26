@@ -22,8 +22,8 @@ window.PROJECTS = [
     title: "Uneven Ground",
     summary:
       "An exploration of the Trans Rights Indicator Project, a record built to follow the legal status of trans people worldwide.",
-    tags: ["Python", "Data Story", "D3.js"],
-    pageTags: ["Data Story", "Python", "D3.js"],
+    tags: ["Python", "Data story", "D3.js"],
+    pageTags: ["Data story", "Python", "D3.js"],
     accent: "#5A37D1",
     cover: "assets/img/uneven-ground-cover.jpg",
     card: "assets/img/uneven-ground-card.jpg",
@@ -36,7 +36,7 @@ window.PROJECTS = [
     summary:
       "An interactive dashboard examining rental affordability, purchase accessibility, and displacement pressure across Berlin's 58 neighbourhoods.",
     // Chips on the Home / Works cards
-    tags: ["Data Viz", "Tableau", "D3.js"],
+    tags: ["Data viz", "Tableau", "D3.js"],
     // Chips in the case-study sidebar (falls back to `tags`)
     pageTags: ["dbt", "Tableau", "D3.js"],
     accent: "#9F693C",
@@ -48,8 +48,8 @@ window.PROJECTS = [
   {
     slug: "affordable-for-whom",
     title: "Affordable for Whom?",
-    summary: "Exploring Rental Affordability in Berlin (2013 to 2023)",
-    tags: ["Python", "Data Viz", "Geoanalysis"],
+    summary: "Exploring rental affordability in Berlin (2013 to 2023)",
+    tags: ["Python", "Data viz", "Geoanalysis"],
     accent: "#D4583B",
     cover: "assets/img/affordable-cover.png",
     card: "assets/img/affordable-card.png",
@@ -61,7 +61,7 @@ window.PROJECTS = [
     title: "Barcelona Green Spaces",
     summary:
       "An interactive map of how green each of Barcelona's 73 neighbourhoods is, and what kind of green it has, through four indicators built on the city's open data.",
-    tags: ["Data Viz", "Geoanalysis", "MapLibre"],
+    tags: ["Data viz", "Geoanalysis", "MapLibre"],
     accent: "#3F7D5A",
     cover: "assets/img/barcelona-green-cover.jpg",
     live: "https://ivan13f.github.io/how-green-is-your-neighbourhood/#12.46/41.39686/2.17551",
@@ -76,8 +76,8 @@ window.PROJECTS = [
     group: "other",
     title: "On Site",
     summary:
-      "Geo-location of historical imagery, stories, audio tours and AR Experiences for curious Berliners.",
-    tags: ["UX Design", "User Research", "UI Design"],
+      "Geo-location of historical imagery, stories, audio tours and AR experiences for curious Berliners.",
+    tags: ["UX design", "User research", "UI design"],
     accent: "#C94A14",
     cover: "assets/img/onsite-cover.jpg", // Other Projects card
     card: "assets/img/onsite-card.jpg", // "More projects" carousel
@@ -87,8 +87,8 @@ window.PROJECTS = [
     slug: "aside",
     group: "other",
     title: "Aside",
-    summary: "Money-saving App to simplify and motivate through visualisations.",
-    tags: ["UX Design", "UI Design", "Branding"],
+    summary: "Money-saving app to simplify and motivate through visualisations.",
+    tags: ["UX design", "UI design", "Branding"],
     accent: "#6E62B8",
     cover: "assets/img/aside-cover.jpg",
     card: "assets/img/aside-card.jpg",
@@ -98,7 +98,7 @@ window.PROJECTS = [
     group: "other",
     title: "Spotlight",
     summary: "One place with all stages in town, ticketing service and easy ticket exchange platform.",
-    tags: ["UI Design", "Prototyping"],
+    tags: ["UI design", "Prototyping"],
     accent: "#80701F",
     cover: "assets/img/spotlight-cover.jpg",
     card: "assets/img/spotlight-card.jpg",
@@ -108,7 +108,7 @@ window.PROJECTS = [
     group: "other",
     title: "Portfolio Sara Novi",
     summary: "Portfolio website designed for an architect and artist, bringing together her architecture, performance and interdisciplinary art work.",
-    tags: ["Web Design", "UI Design"],
+    tags: ["Web design", "UI design"],
     accent: "#B4567A",
     cover: "assets/img/saranovi-cover.jpg",
     live: "https://www.saranovi.com",
@@ -124,13 +124,13 @@ window.SITE = {
   timeZone: "Europe/Berlin",
   socials: [
     { label: "Behance", href: "https://www.behance.net/ivan-alfonsoburgos" },
-    { label: "Linkedin", href: "https://www.linkedin.com/in/ivan-alfonsoburgos/" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/ivan-alfonsoburgos/" },
     { label: "GitHub", href: "https://github.com/ivan13f" },
   ],
   // First-level navigation. `match` lists the page keys (body[data-page]) that count as "current".
   pages: [
     { key: "home", label: "Home", href: "index.html", match: ["home", "imprint"] },
     { key: "about", label: "About", href: "about.html", match: ["about"] },
-    { key: "works", label: "Selected Works", href: "works.html", match: ["works", "project"] },
+    { key: "works", label: "Selected works", href: "works.html", match: ["works", "project"] },
   ],
 };

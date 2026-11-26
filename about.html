@@ -10,10 +10,8 @@
   <link rel="icon" href="assets/img/favicon-light.png" media="(prefers-color-scheme: light)">
   <link rel="icon" href="assets/img/favicon-dark.png" media="(prefers-color-scheme: dark)">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="css/style.css?v=20261118c">
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css?v=20261126f">
   <script>document.documentElement.classList.add("js")</script>
 </head>
 <body data-page="about" data-nav-appear>
@@ -22,7 +20,8 @@
   <main class="wrap page">
     <section class="about-hero" aria-label="About me">
       <div class="about-hero__text" data-appear="right">
-        <h1 class="t-lead c-muted"><span class="c-ink">I’m a data visualization designer based in Berlin, with a background in architecture and urban research.</span> I work on the whole path from raw tables to a published story: cleaning and modelling the data, analysing it, and designing the charts, maps and dashboards people read.</h1>
+        <h1 class="t-lead">I’m a data visualization designer based in Berlin, with a background in architecture and urban research.</h1>
+        <p class="t-lead c-muted">I work on the whole path from raw tables to a published story: cleaning and modelling the data, analysing it, and designing the charts, maps and dashboards people read.</p>
       </div>
       <div class="about-hero__photo" data-appear="up">
         <img src="assets/img/about-portrait.png" alt="Portrait of Iván Alfonso Burgos" width="2048" height="1392">
@@ -31,32 +30,32 @@
 
     <div class="about-row">
       <div class="faq">
-        <div class="acc" data-acc>
-          <button class="acc__head" type="button" aria-expanded="false">
+        <div class="acc is-open" data-acc>
+          <button class="acc__head" type="button" aria-expanded="true">
             <span>Where do I come from?</span>
             <svg class="acc__chev" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 15l6-6 6 6" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </button>
           <div class="acc__body"><div><p>I trained in architecture and worked in urban research and design, studying how people use buildings and cities. Questions about housing, public space and who has access to them led me to data, and to learning the tools to answer them myself.</p></div></div>
         </div>
 
-        <div class="acc" data-acc>
-          <button class="acc__head" type="button" aria-expanded="false">
+        <div class="acc is-open" data-acc>
+          <button class="acc__head" type="button" aria-expanded="true">
             <span>How does design shape the way I work with data?</span>
             <svg class="acc__chev" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 15l6-6 6 6" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </button>
           <div class="acc__body"><div><p>Design gives structure to my analytical process. It helps me think visually and systemically, not just about how data looks, but how it’s understood. I approach datasets like design problems, organizing complexity into clear, meaningful forms.</p></div></div>
         </div>
 
-        <div class="acc" data-acc>
-          <button class="acc__head" type="button" aria-expanded="false">
+        <div class="acc is-open" data-acc>
+          <button class="acc__head" type="button" aria-expanded="true">
             <span>What guides my approach to data visualization?</span>
             <svg class="acc__chev" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 15l6-6 6 6" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </button>
           <div class="acc__body"><div><p>I aim to make complexity understandable and engaging for both technical and non-technical audiences. Clarity, narrative, and structure are key to turning data into insights that support informed decisions.</p></div></div>
         </div>
 
-        <div class="acc" data-acc>
-          <button class="acc__head" type="button" aria-expanded="false">
+        <div class="acc is-open" data-acc>
+          <button class="acc__head" type="button" aria-expanded="true">
             <span>What do I find most meaningful about working with data?</span>
             <svg class="acc__chev" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 15l6-6 6 6" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </button>
@@ -72,7 +71,9 @@
 
   <div data-footer></div>
 
-  <script src="js/projects.js?v=20261118c"></script>
-  <script src="js/site.js?v=20261118c"></script>
+  <script src="js/projects.js?v=20261126f"></script>
+  <script src="js/site.js?v=20261126f"></script>
+  <script data-goatcounter="https://ivan-alfonsoburgos.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
