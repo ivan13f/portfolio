@@ -13,8 +13,8 @@
   <title>Design System — I-AB</title>
   <link rel="icon" href="assets/img/favicon-light.png" media="(prefers-color-scheme: light)">
   <link rel="icon" href="assets/img/favicon-dark.png" media="(prefers-color-scheme: dark)">
-  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=20261126f">
+  <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css?v=20261202">
   <script>document.documentElement.classList.add("js")</script>
   <style>
     /* Styles for this reference page only (prefixed ds-). The site's own components come from css/style.css. */
@@ -241,7 +241,7 @@
         </section>
 
         <section class="ds-section" id="t3" data-code="T3" data-ds-title="Typography" data-ds-group="Tokens">
-          <p class="ds-desc">Inter everywhere, hosted with the site. Six sizes on a major-third scale (each 1.25× the one below): <b>13 · 16 · 20 · 25 · 31 · 39</b>, as the tokens <code>--text-sm</code> to <code>--text-2xl</code>. Weight carries the rest of the hierarchy (400 read · 500 UI · 600 headings · 700 logo). Georgia only for persona names. Specs on the left are measured live from each sample. On phones the hero headline, tagline, page title and leads step down one place on the scale.</p>
+          <p class="ds-desc">Manrope everywhere, hosted with the site. Six sizes on a major-third scale (each 1.25× the one below): <b>13 · 16 · 20 · 25 · 31 · 39</b>, as the tokens <code>--text-sm</code> to <code>--text-2xl</code>. Weight carries the rest of the hierarchy (400 read · 500 UI · 600 headings · 700 logo). Georgia only for persona names. Specs on the left are measured live from each sample. On phones the hero headline, tagline, page title and leads step down one place on the scale.</p>
           <div class="ds-demo ds-demo--col" id="ds-type"></div>
           <p class="ds-small">Two-tone lead: <code>&lt;p class="t-lead c-muted"&gt;&lt;span class="c-ink"&gt;Key sentence.&lt;/span&gt; The rest…&lt;/p&gt;</code>. Sentence case everywhere, including buttons, labels and tags. Proper names keep their capitals. Three small labels are set in capitals through CSS: outline buttons, link-card labels and “Scroll for more”.</p>
         </section>
@@ -647,6 +647,12 @@
         <section class="ds-section" id="log" data-code="LOG" data-ds-title="Design changes" data-ds-group="Changelog">
           <p class="ds-desc">Newest first. Claude adds an entry here (and updates <code>DESIGN.md</code>) whenever the design changes.</p>
           <ol class="ds-log" id="ds-log">
+            <li data-date="2026-12-02">
+              <time>2 Dec 2026</time>
+              <ul>
+                <li><span class="ds-code">T3</span>Trial: Manrope replaces Inter as the one typeface, hosted with the site (<code>assets/fonts/manrope-latin.woff2</code>). Sizes, weights, tracking and line heights are unchanged.</li>
+              </ul>
+            </li>
             <li data-date="2026-11-26">
               <time>26 Nov 2026</time>
               <ul>
@@ -791,8 +797,8 @@
     document.getElementById("ds-toc").innerHTML = html;
   })();
   </script>
-  <script src="js/projects.js?v=20261126f"></script>
-  <script src="js/site.js?v=20261126f"></script>
+  <script src="js/projects.js?v=20261202"></script>
+  <script src="js/site.js?v=20261202"></script>
   <script>
   /* Reference-page behaviour: live token readouts, generated demos, notes and the section index. */
   (function () {

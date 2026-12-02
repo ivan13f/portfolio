@@ -35,7 +35,7 @@
     5px 5px 7.07px -3.75px rgba(0, 0, 0, 0.06);
   --shadow-menu: 0 10px 20px rgba(0, 0, 0, 0.05);
 
-  --font: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
   --serif: Georgia, "Times New Roman", serif;
 
   /* Type: six sizes on a major-third scale, each 1.25× the one below, from 16px */
@@ -54,13 +54,13 @@
   --radius-full: 999px;
 }
 
-/* Inter, hosted with the site (Latin, weights 400 to 700), so no request goes to Google */
+/* Manrope, hosted with the site (Latin, weights 400 to 700), so no request goes to Google */
 @font-face {
-  font-family: "Inter";
+  font-family: "Manrope";
   font-style: normal;
   font-weight: 400 700;
   font-display: swap;
-  src: url("../assets/fonts/inter-latin.woff2") format("woff2");
+  src: url("../assets/fonts/manrope-latin.woff2") format("woff2");
 }
 
 @media (max-width: 1023.98px) {

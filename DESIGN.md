@@ -11,7 +11,7 @@ The rules behind www.ivan-alfonsoburgos.com. `css/style.css` holds the actual va
 ## 1. Character
 
 - **Quiet, editorial, warm.** A warm off-white canvas, white cards with hairline borders, and near-black text. The interface stays neutral: color comes from each project's accent and from the work itself (maps, charts, dashboards).
-- **One typeface, six sizes.** Inter does everything, on a six-step scale, and weight sets the rest of the hierarchy: 400 for reading, 500 for interface labels, 600 for headings, 700 only for the logo. Georgia appears only in persona names, as an editorial accent.
+- **One typeface, six sizes.** Manrope does everything, on a six-step scale, and weight sets the rest of the hierarchy: 400 for reading, 500 for interface labels, 600 for headings, 700 only for the logo. Georgia appears only in persona names, as an editorial accent.
 - **Generous space.** Large vertical gaps (80–120px), left-aligned layouts, and text columns of at most 628px.
 - **Soft, sparing motion.** Elements slide in once, on page load or when scrolled into view. Hover states lift with a small spring. Only two things loop: the green "available" pulse and the hero tagline.
 
@@ -69,7 +69,7 @@ When choosing a new accent, see §7: darker accents keep text readable.
 
 ### 2.3 Typography
 
-Font stack: `"Inter", system-ui, -apple-system, "Segoe UI", sans-serif` (the `--font` token). Inter is hosted with the site, not loaded from Google: `assets/fonts/inter-latin.woff2` (Latin, variable weight 400 to 700), declared with `@font-face` in `css/style.css` and preloaded on every page. Antialiased. Body text is 16px with a line height of 1.5.
+Font stack: `"Manrope", system-ui, -apple-system, "Segoe UI", sans-serif` (the `--font` token). Manrope is hosted with the site, not loaded from Google: `assets/fonts/manrope-latin.woff2` (Latin, variable weight 400 to 700), declared with `@font-face` in `css/style.css` and preloaded on every page. Antialiased. Body text is 16px with a line height of 1.5.
 
 **Six sizes, on a major-third scale** (each 1.25× the one below, from 16px). Never add a size outside this scale. The one exception is `--text-cta` (14px), used only for the dark "Get in touch" button.
 
@@ -348,7 +348,7 @@ Captures: blocks that were layered Framer drawings (the On Site style kit, the A
 | About (`about.html`) | Two columns: intro (an ink statement, the `<h1>`, then the `--muted` lead as its own paragraph, both `.t-lead`) and a black-and-white portrait (ratio 633/400). Then the accordion (4 questions, as wide as the intro) beside a bordered card (as wide as the photo) saying "Currently open for new opportunities…". |
 | Case study (`<slug>.html`) | Sidebar + content. Content order: hero → quick facts → sections (each with an `id`, `data-toc`, eyebrow and h2) → usually ends with "Retrospective / What I learned". Then "More projects" and the footer. Start from `project-template.html`. |
 | Other Project (`onsite.html`, `aside.html`, `spotlight.html`) | The same sidebar, hero and facts. Sections, text and images follow the original Framer pages, built with §4.14 blocks; headings are in sentence case like every page, and only spelling slips were fixed. No live button: the Figma prototypes are embedded in the page. |
-| Imprint (`imprint.html`) | Title + date, then an address card (300 wide) beside the legal text (16px `--muted`, headings in ink). The legal text ends with a fonts section (Schriftarten): Inter is hosted with the site, so no data goes to Google for fonts. |
+| Imprint (`imprint.html`) | Title + date, then an address card (300 wide) beside the legal text (16px `--muted`, headings in ink). The legal text ends with a fonts section (Schriftarten): Manrope is hosted with the site, so no data goes to Google for fonts. |
 
 ---
 

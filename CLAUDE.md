@@ -20,7 +20,7 @@ Read `DESIGN.md` first and follow it: tokens, components, motion, accessibility 
 
 ## Fonts
 
-Inter is hosted with the site (`assets/fonts/inter-latin.woff2`), never loaded from Google Fonts, so no visitor data goes to Google and the Imprint's fonts section stays true. To change the typeface, add its file under `assets/fonts/`, update the `@font-face` rule and `--font` in `css/style.css` and the preload link on every page.
+Manrope is hosted with the site (`assets/fonts/manrope-latin.woff2`), never loaded from Google Fonts, so no visitor data goes to Google and the Imprint's fonts section stays true. To change the typeface, add its file under `assets/fonts/`, update the `@font-face` rule and `--font` in `css/style.css` and the preload link on every page.
 
 ## Analytics
 
@@ -28,7 +28,7 @@ GoatCounter (https://ivan-alfonsoburgos.goatcounter.com) counts visits. Its scri
 
 ## Cache busting
 
-GitHub Pages lets browsers cache files for 10 minutes, so an edited file can look unchanged. Every page links the stylesheet and scripts with a version tag (`css/style.css?v=20261126f`). When `css/style.css`, `js/site.js` or `js/projects.js` changes, set the tag to the current date on every page. When an image's content changes, give it a new filename rather than overwriting it.
+GitHub Pages lets browsers cache files for 10 minutes, so an edited file can look unchanged. Every page links the stylesheet and scripts with a version tag (`css/style.css?v=20261202`). When `css/style.css`, `js/site.js` or `js/projects.js` changes, set the tag to the current date on every page. When an image's content changes, give it a new filename rather than overwriting it.
 
 ## Checking changes
 
