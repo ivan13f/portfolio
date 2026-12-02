@@ -14,7 +14,7 @@
   <link rel="icon" href="assets/img/favicon-light.png" media="(prefers-color-scheme: light)">
   <link rel="icon" href="assets/img/favicon-dark.png" media="(prefers-color-scheme: dark)">
   <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=20261202">
+  <link rel="stylesheet" href="css/style.css?v=20261202b">
   <script>document.documentElement.classList.add("js")</script>
   <style>
     /* Styles for this reference page only (prefixed ds-). The site's own components come from css/style.css. */
@@ -44,14 +44,14 @@
     .ds-pill { display: inline-flex; align-items: center; gap: 6px; padding: 3px 12px; border: 1px solid var(--line); border-radius: 20px; background: var(--surface); font-size: 13px; }
     .ds-how { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 8px; }
     .ds-how > div { padding: 19px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
-    .ds-how b { display: block; margin-bottom: 6px; font-weight: 600; }
+    .ds-how b { display: block; margin-bottom: 6px; font-weight: 700; }
     .ds-how p { font-size: 14px; color: var(--muted); }
 
     .ds-part { display: flex; flex-direction: column; gap: 70px; }
     .ds-part > .ds-part-title { padding-bottom: 14px; border-bottom: 1px solid var(--line); }
     .ds-section { display: flex; flex-direction: column; gap: 22px; scroll-margin-top: 108px; }
     .ds-head { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
-    .ds-head h2 { font-size: 26px; line-height: 1.4; font-weight: 600; letter-spacing: -0.01em; }
+    .ds-head h2 { font-size: 26px; line-height: 1.4; font-weight: 700; letter-spacing: -0.01em; }
     .ds-head .ds-note-btn { margin-left: auto; }
     .ds-code {
       display: inline-flex; align-items: center; justify-content: center;
@@ -74,7 +74,7 @@
     .ds-caption { width: 100%; font-size: 13px; color: var(--muted); }
 
     .ds-table { width: 100%; border-collapse: collapse; font-size: 14px; }
-    .ds-table th { padding: 8px 12px; border-bottom: 1px solid var(--line); text-align: left; font-size: 12px; font-weight: 500; letter-spacing: 0.03em; text-transform: uppercase; color: var(--muted); }
+    .ds-table th { padding: 8px 12px; border-bottom: 1px solid var(--line); text-align: left; font-size: 12px; font-weight: 600; letter-spacing: 0.03em; text-transform: uppercase; color: var(--muted); }
     .ds-table td { padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
     .ds-table tr:last-child td { border-bottom: 0; }
     .ds-tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); padding: 6px 8px; }
@@ -87,7 +87,7 @@
     .ds-swatch__hex { font: 12.5px/1.4 var(--ds-mono); color: var(--muted); text-transform: uppercase; }
     .ds-swatch__use { margin-top: 4px; font-size: 13px; line-height: 1.45; color: var(--muted); }
 
-    .ds-aa { display: inline-flex; align-items: center; padding: 1px 8px; border-radius: 10px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+    .ds-aa { display: inline-flex; align-items: center; padding: 1px 8px; border-radius: 10px; font-size: 12px; font-weight: 700; white-space: nowrap; }
     .ds-aa--pass { color: var(--ds-pass); background: var(--ds-pass-bg); }
     .ds-aa--warn { color: var(--ds-warn); background: var(--ds-warn-bg); }
 
@@ -101,7 +101,7 @@
     .ds-type:first-child { padding-top: 0; }
     .ds-type:last-child { padding-bottom: 0; border-bottom: 0; }
     .ds-type__spec { display: flex; flex-direction: column; gap: 2px; }
-    .ds-type__spec b { font-weight: 600; font-size: 14px; }
+    .ds-type__spec b { font-weight: 700; font-size: 14px; }
     .ds-type__spec span { font: 12px/1.5 var(--ds-mono); color: var(--muted); }
     .ds-type__sample { min-width: 0; overflow-wrap: anywhere; }
 
@@ -117,7 +117,7 @@
     .ds-motion { display: flex; flex-direction: column; gap: 12px; width: 190px; }
     .ds-motion__stage { position: relative; display: grid; place-items: center; height: 150px; border: 1px dashed var(--line); border-radius: 14px; background: var(--bg); overflow: hidden; }
     .ds-motion__box { width: 64px; height: 64px; border-radius: 14px; background: var(--ink); }
-    .ds-motion b { font-weight: 600; font-size: 14px; }
+    .ds-motion b { font-weight: 700; font-size: 14px; }
     .ds-motion span { font-size: 13px; color: var(--muted); }
     .ds-replay { align-self: flex-start; }
 
@@ -135,7 +135,7 @@
     .ds-pages { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
     .ds-page { display: flex; flex-direction: column; gap: 8px; padding: 19px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); text-decoration: none; transition: box-shadow 0.4s var(--ease-spring); }
     .ds-page:hover { box-shadow: var(--shadow-card); }
-    .ds-page b { font-weight: 600; }
+    .ds-page b { font-weight: 700; }
     .ds-page p { font-size: 14px; color: var(--muted); }
 
     .ds-log { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; }
@@ -159,7 +159,7 @@
     .ds-note textarea {
       width: 100%; min-height: 84px; padding: 12px 14px; resize: vertical;
       border: 1px solid var(--line); border-radius: 12px; background: var(--surface);
-      font: 15px/1.5 var(--font); color: var(--ink);
+      font: 500 15px/1.5 var(--font); color: var(--ink);
     }
     .ds-note textarea:focus { outline: 2px solid var(--ink); outline-offset: 1px; }
     .ds-dock {
@@ -168,7 +168,7 @@
       border-radius: 14px; background: var(--ink); color: #f4f4f4; box-shadow: var(--shadow-card);
       font-size: 14px;
     }
-    .ds-dock button { height: 32px; padding: 0 12px; border: 0; border-radius: 8px; font-size: 13px; font-weight: 500; cursor: pointer; }
+    .ds-dock button { height: 32px; padding: 0 12px; border: 0; border-radius: 8px; font-size: 13px; font-weight: 600; cursor: pointer; }
     .ds-dock .ds-copy { background: #f4f4f4; color: var(--ink); }
     .ds-dock .ds-clear { background: transparent; color: #f4f4f4; border: 1px solid rgba(244, 244, 244, 0.35); }
 
@@ -241,7 +241,7 @@
         </section>
 
         <section class="ds-section" id="t3" data-code="T3" data-ds-title="Typography" data-ds-group="Tokens">
-          <p class="ds-desc">Manrope everywhere, hosted with the site. Six sizes on a major-third scale (each 1.25× the one below): <b>13 · 16 · 20 · 25 · 31 · 39</b>, as the tokens <code>--text-sm</code> to <code>--text-2xl</code>. Weight carries the rest of the hierarchy (400 read · 500 UI · 600 headings · 700 logo). Georgia only for persona names. Specs on the left are measured live from each sample. On phones the hero headline, tagline, page title and leads step down one place on the scale.</p>
+          <p class="ds-desc">Manrope everywhere, hosted with the site. Six sizes on a major-third scale (each 1.25× the one below): <b>13 · 16 · 20 · 25 · 31 · 39</b>, as the tokens <code>--text-sm</code> to <code>--text-2xl</code>. Weight carries the rest of the hierarchy (500 read · 600 UI · 700 headings · 800 logo and bold). Georgia only for persona names. Specs on the left are measured live from each sample. On phones the hero headline, tagline, page title and leads step down one place on the scale.</p>
           <div class="ds-demo ds-demo--col" id="ds-type"></div>
           <p class="ds-small">Two-tone lead: <code>&lt;p class="t-lead c-muted"&gt;&lt;span class="c-ink"&gt;Key sentence.&lt;/span&gt; The rest…&lt;/p&gt;</code>. Sentence case everywhere, including buttons, labels and tags. Proper names keep their capitals. Three small labels are set in capitals through CSS: outline buttons, link-card labels and “Scroll for more”.</p>
         </section>
@@ -472,7 +472,7 @@
             </div>
             <div class="stack">
               <h3 class="cs-subhead">A sub-heading inside a section</h3>
-              <div class="prose"><p><code>.cs-subhead</code> (23/600) introduces a group of blocks within a section, such as four figures. Titles under it step down to <code>h4.tile__title</code>.</p></div>
+              <div class="prose"><p><code>.cs-subhead</code> (20/700) introduces a group of blocks within a section, such as four figures. Titles under it step down to <code>h4.tile__title</code>.</p></div>
             </div>
           </div>
         </section>
@@ -594,7 +594,7 @@
           <div class="ds-demo ds-demo--col ds-accented">
             <div class="cols-3 cols--equal" style="width:100%">
               <div class="tile tile--surface"><img class="tile__icon" src="assets/img/ux-icon-curiosity.png" alt="" width="80" height="80"><h3 class="tile__title">Icon tile</h3><p><code>.tile--surface</code> + <code>.tile__icon</code></p></div>
-              <div class="tile tile--surface"><span class="ring">1</span><p class="tile__lead">Ring number and 18/500 lead</p></div>
+              <div class="tile tile--surface"><span class="ring">1</span><p class="tile__lead">Ring number and 20/600 lead</p></div>
               <div class="tile tile--outline tile--sm"><p><code>.tile--outline.tile--sm</code>: a “need” card in a user-story table</p></div>
             </div>
             <div class="cols-2" style="width:100%">
@@ -650,7 +650,8 @@
             <li data-date="2026-12-02">
               <time>2 Dec 2026</time>
               <ul>
-                <li><span class="ds-code">T3</span>Trial: Manrope replaces Inter as the one typeface, hosted with the site (<code>assets/fonts/manrope-latin.woff2</code>). Sizes, weights, tracking and line heights are unchanged.</li>
+                <li><span class="ds-code">T3</span>Trial: Manrope replaces Inter as the one typeface, hosted with the site (<code>assets/fonts/manrope-latin.woff2</code>). Sizes, tracking and line heights are unchanged.</li>
+                <li><span class="ds-code">T3</span>Every weight moves up one step, because Manrope draws lighter than Inter: 400 → 500, 500 → 600, 600 → 700, 700 → 800. Georgia persona names stay at 400.</li>
               </ul>
             </li>
             <li data-date="2026-11-26">
@@ -797,8 +798,8 @@
     document.getElementById("ds-toc").innerHTML = html;
   })();
   </script>
-  <script src="js/projects.js?v=20261202"></script>
-  <script src="js/site.js?v=20261202"></script>
+  <script src="js/projects.js?v=20261202b"></script>
+  <script src="js/site.js?v=20261202b"></script>
   <script>
   /* Reference-page behaviour: live token readouts, generated demos, notes and the section index. */
   (function () {
@@ -963,7 +964,7 @@
     if (PROJECTS[0]) {
       $("#ds-sidebar").style.setProperty("--accent", p0.accent);
       $("#ds-sidebar").innerHTML =
-        '<div class="case-card" style="flex:1 0 auto"><div><h3 style="font-size:29px; line-height:1.2; font-weight:600; letter-spacing:-0.01em">' + esc(p0.title) + "</h3><p>" + esc(p0.summary) + "</p></div>" +
+        '<div class="case-card" style="flex:1 0 auto"><div><h3 style="font-size:29px; line-height:1.2; font-weight:700; letter-spacing:-0.01em">' + esc(p0.title) + "</h3><p>" + esc(p0.summary) + "</p></div>" +
         '<div class="chips">' + (p0.pageTags || p0.tags).map(function (t) { return '<span class="chip">' + esc(t) + "</span>"; }).join("") + "</div></div>" +
         '<div class="toc"><a>Context</a><a class="is-active">Personas &amp; Questions</a><a>Sources</a><a>Retrospective</a></div>' +
         '<span class="live-btn">' + esc(p0.liveLabel || "See live project ↗︎") + "</span>";

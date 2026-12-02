@@ -11,7 +11,7 @@ The rules behind www.ivan-alfonsoburgos.com. `css/style.css` holds the actual va
 ## 1. Character
 
 - **Quiet, editorial, warm.** A warm off-white canvas, white cards with hairline borders, and near-black text. The interface stays neutral: color comes from each project's accent and from the work itself (maps, charts, dashboards).
-- **One typeface, six sizes.** Manrope does everything, on a six-step scale, and weight sets the rest of the hierarchy: 400 for reading, 500 for interface labels, 600 for headings, 700 only for the logo. Georgia appears only in persona names, as an editorial accent.
+- **One typeface, six sizes.** Manrope does everything, on a six-step scale, and weight sets the rest of the hierarchy: 500 for reading, 600 for interface labels, 700 for headings, 800 only for the logo and bold text without a weight of its own. Georgia appears only in persona names, as an editorial accent.
 - **Generous space.** Large vertical gaps (80–120px), left-aligned layouts, and text columns of at most 628px.
 - **Soft, sparing motion.** Elements slide in once, on page load or when scrolled into view. Hover states lift with a small spring. Only two things loop: the green "available" pulse and the hero tagline.
 
@@ -69,25 +69,25 @@ When choosing a new accent, see §7: darker accents keep text readable.
 
 ### 2.3 Typography
 
-Font stack: `"Manrope", system-ui, -apple-system, "Segoe UI", sans-serif` (the `--font` token). Manrope is hosted with the site, not loaded from Google: `assets/fonts/manrope-latin.woff2` (Latin, variable weight 400 to 700), declared with `@font-face` in `css/style.css` and preloaded on every page. Antialiased. Body text is 16px with a line height of 1.5.
+Font stack: `"Manrope", system-ui, -apple-system, "Segoe UI", sans-serif` (the `--font` token). Manrope is hosted with the site, not loaded from Google: `assets/fonts/manrope-latin.woff2` (Latin, variable weight 500 to 800), declared with `@font-face` in `css/style.css` and preloaded on every page. Antialiased. Body text is 16px with a line height of 1.5.
 
 **Six sizes, on a major-third scale** (each 1.25× the one below, from 16px). Never add a size outside this scale. The one exception is `--text-cta` (14px), used only for the dark "Get in touch" button.
 
 | Token | Size | Line height | Used for |
 |---|---|---|---|
-| `--text-2xl` | 39 | 1.1 | Hero headline (`.t-display`) and the grey hero tagline under it (`.ticker`), at the same size; logo (`.logo`, 700, −0.06em) |
+| `--text-2xl` | 39 | 1.1 | Hero headline (`.t-display`) and the grey hero tagline under it (`.ticker`), at the same size; logo (`.logo`, 800, −0.06em) |
 | `--text-xl` | 31 | 1.2 | Page title and footer "Say hello" (`.t-page`) |
 | `--text-lg` | 25 | 1.3 (leads 1.4) | Section and project card titles (`.t-h2`), case-study section headings (`.cs-head h2`), sidebar title (`.case-card h1`), carousel card titles, leads (`.t-lead`), persona names (Georgia) |
 | `--text-md` | 20 | 1.4 | Sub-headings (`.cs-subhead`), question tiles (`.tile__q`), accordion questions, Other project card titles, persona questions, tile leads, quotes, icon headings, card-table heads |
-| `--text-base` | 16 | 1.5 | Body (`body`, `.t-body`, `.prose`), card summaries, fact values, tile titles (`.tile__title`, 600), ring numbers, Impressum text |
+| `--text-base` | 16 | 1.5 | Body (`body`, `.t-body`, `.prose`), card summaries, fact values, tile titles (`.tile__title`, 700), ring numbers, Impressum text |
 | `--text-sm` | 13 | 1.5 | Labels and UI: eyebrows, nav, buttons, chips, the "Available" pill, fact labels, captions, footer meta, small notes (`.tile--sm`). `.t-small` and `.t-xs` are the same size. |
 
-Headings are 600 with slight negative tracking on the big sizes (−0.02em at 31 and 39, −0.015em at 25, −0.01em at 20). On phones (<810) the hero headline and tagline step down to 31, the page title to 25, and leads and case-study headings to 20.
+Headings are 700 with slight negative tracking on the big sizes (−0.02em at 31 and 39, −0.015em at 25, −0.01em at 20). On phones (<810) the hero headline and tagline step down to 31, the page title to 25, and leads and case-study headings to 20.
 
 Rules:
 - **Sentence case everywhere:** headings, eyebrows, section index labels, buttons, link labels, tags, facts and the footer. Only the first word and proper names are capitalised (Berlin, Python, iOS, LOR, project names like Housing Observatory). The one exception is three small labels set in capitals through CSS (`text-transform`), while the HTML keeps sentence case: outline buttons, link-card labels and "Scroll for more".
 - **Two-tone lead:** a lead paragraph opens with its key sentence in ink and continues in the secondary gray, at one size: `<p class="t-lead c-muted"><span class="c-ink">Key sentence.</span> The rest…</p>`. This is used for the Home "About me" teaser. The About intro splits the two: the ink statement is the page's `<h1 class="t-lead">`, and the grey part follows as its own `<p class="t-lead c-muted">`, 24px below.
-- Use bold (`<strong>`, 600) inside body text to highlight key terms, the way the case studies name data sources and concepts. Italic (`<em>`) is for foreign terms and caveats.
+- Use bold (`<strong>`, 700) inside body text to highlight key terms, the way the case studies name data sources and concepts. Italic (`<em>`) is for foreign terms and caveats.
 - Each page has exactly one `<h1>`: the hero headline on Home, the page title on About, Works and Imprint, and the sidebar title on case studies (rendered by `site.js`).
 - No dashes (– or —) in copy; use a comma or rephrase. Number ranges read "2021 to 2024".
 
@@ -187,8 +187,8 @@ Built by `site.js` from `SITE.pages` and `PROJECTS` in `js/projects.js`. Never h
 - **Fade:** a 24px gradient from `--bg` to transparent hangs under the bar (`.nav::after`, no pointer events), so content scrolling beneath it fades out instead of meeting a hard edge.
 - **Level 1:** a dropdown with Home · About · Selected Works. Its label shows the current section: Home and Imprint show "Home", About shows "About", Works and case studies show "Selected Works".
 - **Level 2:** only on case studies. A separator chevron (rotated −90°, `--muted`) is followed by a second dropdown, labelled with the current project. On a main case study it lists only the main projects. On an Other Project (see §4.7) it lists the main projects first, then a divider (`.dd__divider`, 1px `--line`) and the Other Projects, so those pages still lead back to the data work.
-- **Trigger:** 36px tall; min-width 175 (level 2: 235); padding `4px 24px`; `0.5px` border in `--line`; background `--bg`, which changes to `--trigger-hover` on hover or open. Label 13/500. The 20px chevron flips 180° with a spring when open.
-- **Panel:** white, radius 16, `--shadow-menu`, 10px below the trigger. Level 1: padding `24px 16px`, gap 16. Level 2: padding `16px 8px`, gap 10. Items are 36px tall, radius 8 (16 − the 8px inset of the level-2 list), centered 13/500, with a `--bg` hover; the current item uses `--active`. It fades in over 0.25s while moving 4px.
+- **Trigger:** 36px tall; min-width 175 (level 2: 235); padding `4px 24px`; `0.5px` border in `--line`; background `--bg`, which changes to `--trigger-hover` on hover or open. Label 13/600. The 20px chevron flips 180° with a spring when open.
+- **Panel:** white, radius 16, `--shadow-menu`, 10px below the trigger. Level 1: padding `24px 16px`, gap 16. Level 2: padding `16px 8px`, gap 10. Items are 36px tall, radius 8 (16 − the 8px inset of the level-2 list), centered 13/600, with a `--bg` hover; the current item uses `--active`. It fades in over 0.25s while moving 4px.
 - **Behavior:**
   - Desktop opens on hover, with a 140ms close delay and an invisible 10px hover bridge.
   - Click or tap toggles it. A mouse click on a menu already opened by hover keeps it open.
@@ -199,19 +199,19 @@ Built by `site.js` from `SITE.pages` and `PROJECTS` in `js/projects.js`. Never h
 
 | Variant | Class | Specs |
 |---|---|---|
-| Dark CTA | `.btn.btn--dark` | 36h, min-width 170, padding `0 24px`, `--ink` background, `#F4F4F4` text 14/500 (`--text-cta`, a little larger than the other buttons), radius 8. Hover: `--bg` background, `--ink` text and a `1px --line` hairline (inset, so the size doesn't shift) |
-| Outline | `.btn.btn--outline` (+ `.btn--lg` for 50h) | Transparent, `1px --line`, ink 13/400 in capitals (CSS `text-transform`), radius 8, hover `--surface`. Arrow as text "→". |
-| Live project | `.live-btn` | Full width, 48h, accent tint background (25%, 35% on hover), `1px` accent border, accent text 16/600, radius 8. Label "See live project ↗︎". |
+| Dark CTA | `.btn.btn--dark` | 36h, min-width 170, padding `0 24px`, `--ink` background, `#F4F4F4` text 14/600 (`--text-cta`, a little larger than the other buttons), radius 8. Hover: `--bg` background, `--ink` text and a `1px --line` hairline (inset, so the size doesn't shift) |
+| Outline | `.btn.btn--outline` (+ `.btn--lg` for 50h) | Transparent, `1px --line`, ink 13/500 in capitals (CSS `text-transform`), radius 8, hover `--surface`. Arrow as text "→". |
+| Live project | `.live-btn` | Full width, 48h, accent tint background (25%, 35% on hover), `1px` accent border, accent text 16/700, radius 8. Label "See live project ↗︎". |
 
 External links open in a new tab with `rel="noopener"`, and email links use `mailto:`. The "↗︎" arrow marks links that leave the site or open email.
 
 ### 4.3 Chips
 
-`.chips > .chip`: padding `4px 12px`, fully rounded, `1px` accent border, 25% accent background, accent text 13/500, gap 12, wrapping. A project's chips come from `tags` (cards) or `pageTags` (case-study sidebar) in `projects.js`. Use them for tools and disciplines, three per project at most.
+`.chips > .chip`: padding `4px 12px`, fully rounded, `1px` accent border, 25% accent background, accent text 13/600, gap 12, wrapping. A project's chips come from `tags` (cards) or `pageTags` (case-study sidebar) in `projects.js`. Use them for tools and disciplines, three per project at most.
 
 ### 4.4 "Available for work" pill
 
-`.available`: fully rounded, `1px --line`, padding `3px 12px`, 13/500 ink. An 8px `--green` dot carries a pulsing copy of itself (scale ×2, fading to 0.1). Shown in the Home hero only. Remove it if no longer available.
+`.available`: fully rounded, `1px --line`, padding `3px 12px`, 13/600 ink. An 8px `--green` dot carries a pulsing copy of itself (scale ×2, fading to 0.1). Shown in the Home hero only. Remove it if no longer available.
 
 ### 4.5 Hero tagline (ticker)
 
@@ -219,7 +219,7 @@ External links open in a new tab with `rel="noopener"`, and email links use `mai
 
 ### 4.6 Link card
 
-`.link-card`: white, radius 16, `1px --line`, padding 19 (a 20px mat), the image radius 8 (ratio `392/366`, cover), max-width 432, content aligned right. Below it a label (13/400 in capitals through CSS, + 20px arrow icon). On hover, `--shadow-card` appears and the arrow nudges 3px. Used for the Home hero (→ Works) and the Home About teaser (→ About).
+`.link-card`: white, radius 16, `1px --line`, padding 19 (a 20px mat), the image radius 8 (ratio `392/366`, cover), max-width 432, content aligned right. Below it a label (13/500 in capitals through CSS, + 20px arrow icon). On hover, `--shadow-card` appears and the arrow nudges 3px. Used for the Home hero (→ Works) and the Home About teaser (→ About).
 
 The hero's image is `assets/img/hero-projects.gif`: 392×366 to fit the card exactly, with stills from each project in rotation, held 2s each with hard cuts, looping. To add a project, keep that size and speed.
 
@@ -237,7 +237,7 @@ The hero's image is `assets/img/hero-projects.gif`: 392×366 to fit the card exa
 **Other project card** (`.ocard`, in `.other-list`): the secondary card for earlier UX case studies, the projects with `group: "other"` in `projects.js`. Rendered into `<div data-project-list="other">` on Selected Works only (never hand-write one). It's meant to read as secondary: a third of the project card's width, a smaller radius, and title and text only, with no chips.
 - White, radius 16, `1px --line`, padding 15 (a 16px mat), the picture radius 8.
 - Image on top at 4:3 (cover, from `cover`), with a 32px "+" circle 8px from the corner.
-- Title 20/600, then the summary at 16px in `--muted`, like the project card summary. Padding `16px 8px 8px`, gap 4.
+- Title 20/700, then the summary at 16px in `--muted`, like the project card summary. Padding `16px 8px 8px`, gap 4.
 - **Hover:** `--shadow-card`, and the "+" rotates 90° (a "↗" nudges for `external: true`, e.g. Portfolio Sara Novi, which links to its site). **Scroll:** the whole row reveals once.
 - **Layout:** a horizontal carousel from the content column to the right page margin: cards 286 wide (a third of the 904 project column), 24 apart, scroll-snap, swipeable, no visible scrollbar. Arrow buttons (`.more__arrows`, `[data-other-arrows]`) sit at the right end of the section title row and appear only when the cards overflow (`site.js`). **Phone:** cards 260 wide (at most 75% of the screen), 12 apart.
 - **Elsewhere:** Other Projects stay off Home, and out of the nav and the "More projects" carousel on the main case studies and Works. On their own pages the project nav lists the main projects, a divider, then the Other Projects (§4.1). Their own case studies keep the case-study sidebar, hero and facts, and their sections follow the original Framer layouts (§4.14). Their nav lists the Other Projects, and their carousel shows the other Other Projects first, then the main projects.
@@ -245,8 +245,8 @@ The hero's image is `assets/img/hero-projects.gif`: 392×366 to fit the card exa
 ### 4.8 Case-study sidebar
 
 `<aside class="case-side" data-case-side>`, built by `site.js`. It contains:
-1. **Case card:** title (25/1.2/600), summary (16 `--muted`), chips from `pageTags`. It fits its content.
-2. **Section index** (`.toc`): one link per `<section id data-toc="Label">` on the page. It takes all the space between the case card and the live button. Links are 32h, radius 8, padding `4px 12px 4px 22px`, with a `--hover` background on hover. As you scroll, the section reaching the top 35% of the window is highlighted (`--active` background, weight 600). Omitted if no section has `data-toc`.
+1. **Case card:** title (25/1.2/700), summary (16 `--muted`), chips from `pageTags`. It fits its content.
+2. **Section index** (`.toc`): one link per `<section id data-toc="Label">` on the page. It takes all the space between the case card and the live button. Links are 32h, radius 8, padding `4px 12px 4px 22px`, with a `--hover` background on hover. As you scroll, the section reaching the top 35% of the window is highlighted (`--active` background, weight 700). Omitted if no section has `data-toc`.
 3. **Live button**, if the project has `live`. It sits at the bottom of the sidebar.
 
 **Height rule:** on desktop, the sidebar and the hero share one height (`--side-h`), so their lower edges always line up. Both start at `--case-top` (122, below the nav) and end `--case-bottom` (24) above the bottom of the window. The sidebar stays sticky at `--case-top` while the content scrolls.
@@ -262,10 +262,10 @@ Keep `.cs-hero` as the first block of `.case-content`, and don't remove `min-wid
 | Block | Markup | Specs |
 |---|---|---|
 | Hero | `.cs-hero > img/video` | Height from the window on desktop (§4.8), ratio 966:746 when stacked; radius 16, cover. Export media at least 1932×1492, with the important content near the center, because the edges crop as the window changes. Video: `muted loop playsinline preload="metadata" data-autoplay`. For a chart that must stay whole, add `.cs-hero--fit` with an inline `--hero-bg` matching the media's background: it fits inside the hero instead of cropping. |
-| Quick facts | `dl.facts` with 4 × `div > dt + dd` | Always Type · Category · Timeframe · Tools, values in sentence case ("Personal project", "2 months"). `--fact` background, `1px --line`, radius 16, padding `12px 24px`; dt 13/500 ink, dd 16 `--muted`; 2 columns on phones. |
+| Quick facts | `dl.facts` with 4 × `div > dt + dd` | Always Type · Category · Timeframe · Tools, values in sentence case ("Personal project", "2 months"). `--fact` background, `1px --line`, radius 16, padding `12px 24px`; dt 13/600 ink, dd 16 `--muted`; 2 columns on phones. |
 | Section | `section.cs-section#id[data-toc]` | `scroll-margin-top: 120px`. Gap modifiers `--tight`, `--mid`, `--loose`. |
-| Section heading | `header.cs-head > p.eyebrow + h2` | Eyebrow 13/500 ink (repeats the index label); h2 25/600. Max 628. |
-| Sub-heading | `h3.cs-subhead` | 20/600, max 628. Splits a long section into groups (e.g. the four figures in Uneven Ground). Titles under it are `h4.tile__title`, so headings stay in order. |
+| Section heading | `header.cs-head > p.eyebrow + h2` | Eyebrow 13/600 ink (repeats the index label); h2 25/700. Max 628. |
+| Sub-heading | `h3.cs-subhead` | 20/700, max 628. Splits a long section into groups (e.g. the four figures in Uneven Ground). Titles under it are `h4.tile__title`, so headings stay in order. |
 | Grouped heading and text | `.stack` (gap 20) / `.stack--40` | |
 | Body text | `.prose` | Max 628, paragraphs 12 apart, disc bullets indented 20. Add `.list--spaced` to a `ul` whose bullets run a few lines each, to set them 12 apart. |
 | Media | `.cs-media > img/video` | Full width, radius 16. Add `data-zoom` to an image to open it in the lightbox on click (optionally `data-zoom="larger.png"`). |
@@ -274,24 +274,24 @@ Keep `.cs-hero` as the first block of `.case-content`, and don't remove `min-wid
 | Phone screen | `img.cs-screen` (or `video`) | A phone screenshot or recording at most 300 wide, so a long screen stays readable without filling the page. Use it in `.cols-3` or beside text in a `.concept__row`. Grids of phone screens skip `.cols-3--stack-narrow`, because stacked they'd run about 1000px tall. |
 | Callout | `aside.callout > img + .prose` | 60px icon, `0.5px --line` border, radius 16, padding `24px 20px`. For definitions ("What is a…?"). |
 | Note | `p.note > em` | White card, `1px --line`, radius 16, padding 24. One caveat or key takeaway in italics. `.note--icon` adds a 24px outlined icon on the left (`.note__icon`, in the accent colour): use a circled "i", not an exclamation point, for caveats. |
-| Tile | `.tile` | `--fact` background, `1px --line`, radius 16, padding 24, gap 12. Title `.tile__title` 16/600. Set `--tile-bg` / `--tile-border` inline for colored tiles. Variants: numbered (`.tile--drs` + `.ring`), question (`.badge--lg` + `.tile__q`). |
+| Tile | `.tile` | `--fact` background, `1px --line`, radius 16, padding 24, gap 12. Title `.tile__title` 16/700. Set `--tile-bg` / `--tile-border` inline for colored tiles. Variants: numbered (`.tile--drs` + `.ring`), question (`.badge--lg` + `.tile__q`). |
 | Grids | `.cols-2`, `.cols-3` | Gap 40, single column on phones. Items align to the top; add `.cols--equal` to stretch every card in a row to the tallest (e.g. the question tiles in Affordable for Whom?). Add `.cols-3--stack-narrow` to cards that need room: they stack between 1024 and 1199px, where three columns beside the sidebar would be under 220 wide (narrower than on any tablet). |
 | Persona card | `article.persona` with `style="--accent:…"` | Accent background, `#F5F5F5` text, radius 16, padding 24, gap 50, min-height 394. Number in a 33px outlined circle, Georgia name (25), 13px description, 20px quoted question. |
 | Numbered step | `.step > .badge + .prose` | 30px filled accent badge (13px number), 30 gap. Pair with `.annotated` to point at parts of an image. For a short numbered list, use `ol.steps.steps--compact > li.step > .badge + span`: gap 12, one line per item. |
 | Annotated image | `figure.annotated > img + .badge×n` | Badges positioned with `left`/`top` in % of the image, with a white halo. Badges shrink to 20px on phones. 564 wide by default; set `width:100%` inline for a wide screenshot. |
-| Arc list | `ol.arc > li.arc__row > .arc__num + p` | The outlined ring (40px, 16/600). For a narrative of three to five steps. |
+| Arc list | `ol.arc > li.arc__row > .arc__num + p` | The outlined ring (40px, 16/700). For a narrative of three to five steps. |
 | Numbered title | `h4.tile__title.num-title > span.ring + text` | A ring before a title, 12 apart: the four figures in Uneven Ground. |
 | Concept row | `.concept > .cs-head + .concept__row` | Two equal columns (text + image or text + text), gap 40 (20 inline for text + text). `.concept__row--thumb` makes it 3:2, for text with a small picture. |
 
 ### 4.10 Accordion (About)
 
-`.acc[data-acc] > button.acc__head + .acc__body > div > p`. White, radius 16, `1px --line`. On About every card starts open: the HTML sets `.is-open` and `aria-expanded="true"`. Header padding 24, question 20/600, 24px chevron (points down when closed, up when open). A closed card shows a `--hover` background on hover. The body opens with a spring height change; answers are 16px `--muted`. Several can be open at once.
+`.acc[data-acc] > button.acc__head + .acc__body > div > p`. White, radius 16, `1px --line`. On About every card starts open: the HTML sets `.is-open` and `aria-expanded="true"`. Header padding 24, question 20/700, 24px chevron (points down when closed, up when open). A closed card shows a `--hover` background on hover. The body opens with a spring height change; answers are 16px `--muted`. Several can be open at once.
 
 ### 4.11 "More projects" carousel
 
 `<section data-more-projects>` at the bottom of each case study, built from the other projects in the current project's group. On an Other Project's page the main projects follow (see §4.7), so the carousel always leads back to the data work. It's removed if no other projects exist.
 - **Header:** outline button "More projects →" (50h) linking to Works, with prev/next arrow buttons that only appear when the cards overflow.
-- **Cards** (`.mcard`): 408 wide, white, radius 16, padding 19 (a 20px mat), the picture radius 8. Image at ratio `368/459` (portrait; uses `card`, falling back to `cover`), title 25/600, summary 16 `--muted`. Hover adds `--shadow-card` and lifts the card 4px.
+- **Cards** (`.mcard`): 408 wide, white, radius 16, padding 19 (a 20px mat), the picture radius 8. Image at ratio `368/459` (portrait; uses `card`, falling back to `cover`), title 25/700, summary 16 `--muted`. Hover adds `--shadow-card` and lifts the card 4px.
 - **Scrolling:** horizontal with scroll-snap and no visible scrollbar.
 
 ### 4.12 Footer
@@ -319,12 +319,12 @@ Ported from the Framer layouts of the Other Projects, so On Site, Aside and Spot
 |---|---|---|
 | Tile variants | `.tile--surface` · `.tile--sm` · `.tile--outline` | White tile · small tile (padding 15, radius 16, 13px) · white with an accent border (a "need" in a user-story table). |
 | Tile icon | `img.tile__icon` (`--sm`) | 80px (60px with `--sm`, and on phones) black line icon at the top of a tile. Icons are shared as `ux-icon-*.png`. |
-| Ring number | `span.ring` | 40px white circle, `1px --line`, 16/600 number. The one style for a number that labels an item: numbered tiles, questions, features and figure titles. Never show a bare number. Filled accent badges (`.badge`) are for a different job: steps and image annotations. |
-| Lead in a tile | `.tile__lead` | 20/500, for a scenario, hypothesis or card title. |
-| Icon heading | `.icon-head > svg + text` | 32px outlined icon in `--icon` (default the accent) beside a 20/500 label: Problem, Solution, Priority… |
-| Quote | `blockquote.quote` | 20/500, `1px --line` rule on the left, 24 padding. Interview quotes, usually in `.cols-3`. |
-| Persona with photo | `article.profile > img + .profile__body` | White card, radius 16, photo column 265 (radius 8) beside name (20/500), goals and frustrations (16px) and a 16/500 quote. One column on phones. |
-| Card table | `.grid-table[style="--cols:3"]` | Grid of cards with `.grid-table__head` headers (20/600, centred) or `.icon-head` headers; `.grid-table__gap` keeps an empty cell; `.grid-table__row-start` marks the first cell of a row. On phones it's one column; headers hide and each cell shows its column through `data-label`. |
+| Ring number | `span.ring` | 40px white circle, `1px --line`, 16/700 number. The one style for a number that labels an item: numbered tiles, questions, features and figure titles. Never show a bare number. Filled accent badges (`.badge`) are for a different job: steps and image annotations. |
+| Lead in a tile | `.tile__lead` | 20/600, for a scenario, hypothesis or card title. |
+| Icon heading | `.icon-head > svg + text` | 32px outlined icon in `--icon` (default the accent) beside a 20/600 label: Problem, Solution, Priority… |
+| Quote | `blockquote.quote` | 20/600, `1px --line` rule on the left, 24 padding. Interview quotes, usually in `.cols-3`. |
+| Persona with photo | `article.profile > img + .profile__body` | White card, radius 16, photo column 265 (radius 8) beside name (20/600), goals and frustrations (16px) and a 16/600 quote. One column on phones. |
+| Card table | `.grid-table[style="--cols:3"]` | Grid of cards with `.grid-table__head` headers (20/700, centred) or `.icon-head` headers; `.grid-table__gap` keeps an empty cell; `.grid-table__row-start` marks the first cell of a row. On phones it's one column; headers hide and each cell shows its column through `data-label`. |
 | Formats list | `ul.formats > li(.is-open) > b > img + text` | Format names with 40px icons; the open one sits on `--fact` with its description, the others at 60% opacity (like the Framer accordion). |
 | Before/after | `.compare > img + .compare__before > img` + handle + `input[type=range]` | The "after" screen, with the "before" over it up to the handle. Width `--compare-w` (309 by default). `site.js` moves `--pos`; drag, tap or use the arrow keys. Pair with notes in `.compare-row`. |
 | Slideshow | `.slides[data-slides] > .slides__track > img…` | One slide at a time on `--fact`, scroll-snap, arrow buttons added by `site.js` (hidden at the ends). Pair with a notes tile in `.slides-row` (2:1). |
