@@ -114,9 +114,9 @@ Three radii, as tokens. Use only these.
 
 | Token | Value | Used on |
 |---|---|---|
-| `--radius-sm` | 8 | Buttons, nav triggers, dropdown items, section index links, the live button, pictures inside cards, focus ring |
+| `--radius-sm` | 8 | Buttons, chips, nav triggers, dropdown items, section index links, the live button, pictures inside cards, focus ring |
 | `--radius-md` | 16 | Cards (project, other, link, carousel, case card, index), panels (dropdown), tiles, persona cards, accordion, callout, note, facts bar, hero, `.cs-media`, about photo, lightbox image |
-| `--radius-full` | 999 | Chips, the "Available" pill, badges, rings, "+" buttons, carousel and slideshow arrows, dots |
+| `--radius-full` | 999 | The "Available" pill, badges, rings, "+" buttons, carousel and slideshow arrows, dots |
 
 **Nested corners:** when a rounded element sits inside another, its radius is the outer radius minus the gap between them, so the two curves stay parallel. Don't give a nested picture the same radius as its card. When the gap is as large as the outer radius or larger, the curves can't run parallel and the inner radius is free: use 8. That's the case for every card with a picture, whose 16 or 20px mat is at least as wide as its 16 corner, and for tiles with 24px padding.
 
@@ -184,7 +184,7 @@ Horizontal overflow is clipped with `overflow-x: clip` on `html` and `body`, so 
 Built by `site.js` from `SITE.pages` and `PROJECTS` in `js/projects.js`. Never hand-write nav markup.
 
 - **Layout:** logo, 30px gap, crumbs, then the dark "Get in touch ↗︎" button on the right.
-- **Fade:** a 24px gradient from `--bg` to transparent hangs under the bar (`.nav::after`, no pointer events), so content scrolling beneath it fades out instead of meeting a hard edge.
+- **Edge:** the bar's `--bg` background ends in a clean, straight edge, with no border, shadow or fade, so content scrolling beneath it disappears behind that line.
 - **Level 1:** a dropdown with Home · About · Selected Works. Its label shows the current section: Home and Imprint show "Home", About shows "About", Works and case studies show "Selected Works".
 - **Level 2:** only on case studies. A separator chevron (rotated −90°, `--muted`) is followed by a second dropdown, labelled with the current project. On a main case study it lists only the main projects. On an Other Project (see §4.7) it lists the main projects first, then a divider (`.dd__divider`, 1px `--line`) and the Other Projects, so those pages still lead back to the data work.
 - **Trigger:** 36px tall; min-width 175 (level 2: 235); padding `4px 24px`; `0.5px` border in `--line`; background `--bg`, which changes to `--trigger-hover` on hover or open. Label 13/600. The 20px chevron flips 180° with a spring when open.
@@ -207,7 +207,7 @@ External links open in a new tab with `rel="noopener"`, and email links use `mai
 
 ### 4.3 Chips
 
-`.chips > .chip`: padding `4px 12px`, fully rounded, `1px` accent border, 25% accent background, accent text 13/600, gap 12, wrapping. A project's chips come from `tags` (cards) or `pageTags` (case-study sidebar) in `projects.js`. Use them for tools and disciplines, three per project at most.
+`.chips > .chip`: padding `4px 12px`, radius 8 (`--radius-sm`, a soft square like the buttons, not a full pill), `1px` accent border, 25% accent background, accent text 13/600, gap 12, wrapping. A project's chips come from `tags` (cards) or `pageTags` (case-study sidebar) in `projects.js`. Use them for tools and disciplines, three per project at most.
 
 ### 4.4 "Available for work" pill
 

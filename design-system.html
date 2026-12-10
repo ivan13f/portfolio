@@ -14,7 +14,7 @@
   <link rel="icon" href="assets/img/favicon-light.png" media="(prefers-color-scheme: light)">
   <link rel="icon" href="assets/img/favicon-dark.png" media="(prefers-color-scheme: dark)">
   <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=20261202b">
+  <link rel="stylesheet" href="css/style.css?v=20261210">
   <script>document.documentElement.classList.add("js")</script>
   <style>
     /* Styles for this reference page only (prefixed ds-). The site's own components come from css/style.css. */
@@ -647,6 +647,13 @@
         <section class="ds-section" id="log" data-code="LOG" data-ds-title="Design changes" data-ds-group="Changelog">
           <p class="ds-desc">Newest first. Claude adds an entry here (and updates <code>DESIGN.md</code>) whenever the design changes.</p>
           <ol class="ds-log" id="ds-log">
+            <li data-date="2026-12-10">
+              <time>10 Dec 2026</time>
+              <ul>
+                <li><span class="ds-code">C3</span>Chips are soft squares instead of full pills: radius 8 (<code>--radius-sm</code>), like the buttons. Colours, size and padding are unchanged.</li>
+                <li><span class="ds-code">C1</span>The 24px fade under the nav bar is gone: the bar ends in a clean, straight edge again.</li>
+              </ul>
+            </li>
             <li data-date="2026-12-02">
               <time>2 Dec 2026</time>
               <ul>
@@ -798,8 +805,8 @@
     document.getElementById("ds-toc").innerHTML = html;
   })();
   </script>
-  <script src="js/projects.js?v=20261202b"></script>
-  <script src="js/site.js?v=20261202b"></script>
+  <script src="js/projects.js?v=20261210"></script>
+  <script src="js/site.js?v=20261210"></script>
   <script>
   /* Reference-page behaviour: live token readouts, generated demos, notes and the section index. */
   (function () {
@@ -912,9 +919,9 @@
       return '<div class="ds-space"><span>' + v + 'px</span><i style="width:' + v * 3 + 'px"></i></div>';
     }).join("");
     $("#ds-radius").innerHTML = [
-      ["8", "--radius-sm: buttons, nav triggers, dropdown items, index links, pictures inside cards"],
+      ["8", "--radius-sm: buttons, chips, nav triggers, dropdown items, index links, pictures inside cards"],
       ["16", "--radius-md: cards, panels, tiles, hero, media, lightbox"],
-      ["999", "--radius-full: chips, pills, badges, rings, round buttons"]
+      ["999", "--radius-full: the “Available” pill, badges, rings, round buttons"]
     ].map(function (r) {
       return '<div class="ds-radius"><i style="border-radius:' + r[0] + 'px"></i><b class="t-small" style="color:var(--ink)">' + r[0] + "</b>" + esc(r[1]) + "</div>";
     }).join("");
