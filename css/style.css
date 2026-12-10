@@ -145,7 +145,7 @@ button { font: inherit; color: inherit; }
   display: inline-flex;
   align-items: center;
   padding: 4px 12px;
-  border-radius: var(--radius-full);
+  border-radius: var(--radius-sm);
   border: 1px solid var(--accent);
   background: color-mix(in srgb, var(--accent) 25%, transparent);
   color: var(--accent);
@@ -163,17 +163,6 @@ button { font: inherit; color: inherit; }
   inset: 0 0 auto 0;
   z-index: 50;
   background: var(--bg);
-}
-/* A soft fade under the bar, so content scrolling beneath it doesn't meet a hard edge */
-.nav::after {
-  content: "";
-  position: absolute;
-  top: 100%;
-  left: 0;
-  right: 0;
-  height: 24px;
-  background: linear-gradient(var(--bg), transparent);
-  pointer-events: none;
 }
 .nav__inner {
   max-width: var(--max);
