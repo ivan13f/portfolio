@@ -35,7 +35,7 @@
     5px 5px 7.07px -3.75px rgba(0, 0, 0, 0.06);
   --shadow-menu: 0 10px 20px rgba(0, 0, 0, 0.05);
 
-  --font: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font: "ABC Areal", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif; /* trial: Areal is local only, Inter stands in without it */
   --serif: Georgia, "Times New Roman", serif;
 
   /* Type: six sizes on a major-third scale, each 1.25× the one below, from 16px */
@@ -53,6 +53,18 @@
   --radius-md: 16px;
   --radius-full: 999px;
 }
+
+/* Trial: ABC Areal (Dinamo). Its files are not in git (licence: no public repositories), see .gitignore */
+@font-face {
+  font-family: "ABC Areal";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../assets/fonts/areal/ABCArealVariable.woff2") format("woff2");
+}
+@font-face { font-family: "ABC Areal"; font-style: italic; font-weight: 400; font-display: swap; src: url("../assets/fonts/areal/ABCAreal-RegularItalic.woff2") format("woff2"); }
+@font-face { font-family: "ABC Areal"; font-style: italic; font-weight: 500 600; font-display: swap; src: url("../assets/fonts/areal/ABCAreal-MediumItalic.woff2") format("woff2"); }
+@font-face { font-family: "ABC Areal"; font-style: italic; font-weight: 700; font-display: swap; src: url("../assets/fonts/areal/ABCAreal-BoldItalic.woff2") format("woff2"); }
 
 /* Inter, hosted with the site (Latin, weights 400 to 700), so no request goes to Google */
 @font-face {
